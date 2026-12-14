@@ -1,0 +1,43 @@
+{
+  "run": "main",
+  "model": "HistGradientBoostingClassifier",
+  "target": "target_5class",
+  "with_ctx": false,
+  "drop_borderline": false,
+  "n_features_in": 88,
+  "best_params": {
+    "clf__min_samples_leaf": 50,
+    "clf__max_leaf_nodes": 31,
+    "clf__max_features": 0.3,
+    "clf__learning_rate": 0.03,
+    "clf__l2_regularization": 1.0,
+    "clf__class_weight": "inv_sqrt"
+  },
+  "params_from": null,
+  "class_weight_inv_sqrt": {
+    "0": 1.0,
+    "1": 2.358642095613392,
+    "2": 2.8034944229094463,
+    "3": 3.793568741054187,
+    "4": 9.518602795888098
+  },
+  "cv_macro_f1_per_fold": [
+    0.41275906752500846,
+    0.41582082862631486,
+    0.42750822722280785,
+    0.40615498440250625,
+    0.4246970998236123
+  ],
+  "cv_macro_f1_mean": 0.41738804152004993,
+  "cv_macro_f1_std": 0.007821836365588817,
+  "cv_train_macro_f1": 0.699073419121523,
+  "cv_pooled_macro_f1": 0.41751397702022475,
+  "boosting_rounds_per_fold": [
+    230,
+    161,
+    244,
+    251,
+    195
+  ],
+  "runtime_min": 232.0
+}

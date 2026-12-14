@@ -1,0 +1,1356 @@
+column,source_file,code,label
+REGION,accident,1,"Northeast (PA, NJ, NY, NH, VT, RI, MA, ME, CT)"
+REGION,accident,2,"Midwest (OH, IN, IL, MI, WI, MN, ND, SD, NE, IA, MO, KS)"
+REGION,accident,3,"South (MD, DE, DC, WV, VA, KY, TN, NC, SC, GA, FL, AL, MS, LA, AR, OK, TX)"
+REGION,accident,4,"West (MT, ID, WA, OR, CA, NV, NM, AZ, UT, CO, WY, AK, HI)"
+URBANICITY,accident,1,Urban Area
+URBANICITY,accident,2,Rural Area
+MONTH,accident,1,January
+MONTH,accident,2,February
+MONTH,accident,3,March
+MONTH,accident,4,April
+MONTH,accident,5,May
+MONTH,accident,6,June
+MONTH,accident,7,July
+MONTH,accident,8,August
+MONTH,accident,9,September
+MONTH,accident,10,October
+MONTH,accident,11,November
+MONTH,accident,12,December
+DAY_WEEK,accident,1,Sunday
+DAY_WEEK,accident,2,Monday
+DAY_WEEK,accident,3,Tuesday
+DAY_WEEK,accident,4,Wednesday
+DAY_WEEK,accident,5,Thursday
+DAY_WEEK,accident,6,Friday
+DAY_WEEK,accident,7,Saturday
+HOUR,accident,0,0:00am-0:59am
+HOUR,accident,1,1:00am-1:59am
+HOUR,accident,2,2:00am-2:59am
+HOUR,accident,3,3:00am-3:59am
+HOUR,accident,4,4:00am-4:59am
+HOUR,accident,5,5:00am-5:59am
+HOUR,accident,6,6:00am-6:59am
+HOUR,accident,7,7:00am-7:59am
+HOUR,accident,8,8:00am-8:59am
+HOUR,accident,9,9:00am-9:59am
+HOUR,accident,10,10:00am-10:59am
+HOUR,accident,11,11:00am-11:59am
+HOUR,accident,12,12:00pm-12:59pm
+HOUR,accident,13,1:00pm-1:59pm
+HOUR,accident,14,2:00pm-2:59pm
+HOUR,accident,15,3:00pm-3:59pm
+HOUR,accident,16,4:00pm-4:59pm
+HOUR,accident,17,5:00pm-5:59pm
+HOUR,accident,18,6:00pm-6:59pm
+HOUR,accident,19,7:00pm-7:59pm
+HOUR,accident,20,8:00pm-8:59pm
+HOUR,accident,21,9:00pm-9:59pm
+HOUR,accident,22,10:00pm-10:59pm
+HOUR,accident,23,11:00pm-11:59pm
+HOUR,accident,99,Unknown Hours
+HARM_EV,accident,1,Rollover/Overturn
+HARM_EV,accident,2,Fire/Explosion
+HARM_EV,accident,3,Immersion or Partial Immersion
+HARM_EV,accident,5,Fell/Jumped from Vehicle
+HARM_EV,accident,6,Injured In Vehicle (Non-Collision)
+HARM_EV,accident,7,Other Non-Collision
+HARM_EV,accident,8,Pedestrian
+HARM_EV,accident,9,Pedalcyclist
+HARM_EV,accident,10,Railway Vehicle
+HARM_EV,accident,11,Live Animal
+HARM_EV,accident,12,Motor Vehicle In-Transport
+HARM_EV,accident,14,Parked Motor Vehicle
+HARM_EV,accident,15,Non-Motorist on Personal Conveyance
+HARM_EV,accident,16,Thrown or Falling Object
+HARM_EV,accident,17,Boulder
+HARM_EV,accident,18,Other Object (not fixed)
+HARM_EV,accident,19,Building
+HARM_EV,accident,20,Impact Attenuator/Crash Cushion
+HARM_EV,accident,21,Bridge Pier or Support
+HARM_EV,accident,23,Bridge Rail (Includes parapet)
+HARM_EV,accident,24,Guardrail Face
+HARM_EV,accident,25,Concrete Traffic Barrier
+HARM_EV,accident,26,Other Traffic Barrier
+HARM_EV,accident,30,Utility Pole/Light Support
+HARM_EV,accident,31,"Post, Pole or Other Supports"
+HARM_EV,accident,32,Culvert
+HARM_EV,accident,33,Curb
+HARM_EV,accident,34,Ditch
+HARM_EV,accident,35,Embankment
+HARM_EV,accident,38,Fence
+HARM_EV,accident,39,Wall
+HARM_EV,accident,40,Fire Hydrant
+HARM_EV,accident,41,Shrubbery
+HARM_EV,accident,42,Tree (Standing Only)
+HARM_EV,accident,43,Other Fixed Object
+HARM_EV,accident,44,"Pavement Surface Irregularity [ruts, potholes,grates, etc.]"
+HARM_EV,accident,45,Working Motor Vehicle
+HARM_EV,accident,46,Traffic Signal Support
+HARM_EV,accident,48,Snow Bank
+HARM_EV,accident,49,Ridden Animal or Animal Drawn Conveyance
+HARM_EV,accident,50,Bridge Overhead Structure
+HARM_EV,accident,51,Jackknife (harmful to this vehicle)
+HARM_EV,accident,52,Guardrail End
+HARM_EV,accident,53,Mail Box
+HARM_EV,accident,54,"Motor Vehicle In-Transport Strikes or is Struck by Cargo, Persons or Objects Set-in-Motion from/by Another Motor Vehicle In Transport"
+HARM_EV,accident,57,Cable Barrier
+HARM_EV,accident,58,Ground
+HARM_EV,accident,59,Traffic Sign Support
+HARM_EV,accident,72,"Cargo/Equipment Loss, Shift, or Damage [harmful]"
+HARM_EV,accident,73,Object That Had Fallen From Motor Vehicle In-Transport
+HARM_EV,accident,74,Road Vehicle on Rails
+HARM_EV,accident,91,Unknown Object Not Fixed
+HARM_EV,accident,93,Unknown Fixed Object
+HARM_EV,accident,98,"Harmful Event, Details Not Reported"
+HARM_EV,accident,99,Reported as Unknown
+MAN_COLL,accident,0,The First Harmful Event was Not a Collision with a Motor Vehicle In-Transport
+MAN_COLL,accident,1,Front-to-Rear
+MAN_COLL,accident,2,Front-to-Front
+MAN_COLL,accident,6,Angle
+MAN_COLL,accident,7,Sideswipe - Same Direction
+MAN_COLL,accident,8,Sideswipe - Opposite Direction
+MAN_COLL,accident,9,Rear-to-Side
+MAN_COLL,accident,10,Rear-to-Rear
+MAN_COLL,accident,11,Other
+MAN_COLL,accident,98,Not Reported
+MAN_COLL,accident,99,Reported as Unknown
+RELJCT1,accident,0,No
+RELJCT1,accident,1,Yes
+RELJCT1,accident,8,Not Reported
+RELJCT2,accident,1,Non-Junction
+RELJCT2,accident,2,Intersection
+RELJCT2,accident,3,Intersection-Related
+RELJCT2,accident,4,Driveway Access
+RELJCT2,accident,5,Entrance/Exit Ramp Related
+RELJCT2,accident,6,Railway Grade Crossing
+RELJCT2,accident,7,Crossover-Related
+RELJCT2,accident,8,Driveway Access Related
+RELJCT2,accident,16,Shared-Use Path Crossing
+RELJCT2,accident,17,Acceleration/Deceleration Lane
+RELJCT2,accident,18,Through Roadway
+RELJCT2,accident,19,Other location within Interchange Area
+RELJCT2,accident,20,Entrance/Exit Ramp
+RELJCT2,accident,98,Not Reported
+RELJCT2,accident,99,Reported as Unknown
+TYP_INT,accident,1,Not an Intersection
+TYP_INT,accident,2,Four-Way Intersection
+TYP_INT,accident,3,T-Intersection
+TYP_INT,accident,4,Y-Intersection
+TYP_INT,accident,5,Traffic Circle
+TYP_INT,accident,6,Roundabout
+TYP_INT,accident,7,"Five Point, or More"
+TYP_INT,accident,10,L-Intersection
+TYP_INT,accident,11,Other Intersection Type
+TYP_INT,accident,98,Not Reported
+TYP_INT,accident,99,Reported as Unknown
+REL_ROAD,accident,1,On Roadway
+REL_ROAD,accident,2,On Shoulder
+REL_ROAD,accident,3,On Median
+REL_ROAD,accident,4,On Roadside
+REL_ROAD,accident,5,Outside Trafficway
+REL_ROAD,accident,6,Off Roadway-Location Unknown
+REL_ROAD,accident,7,In Parking Lane/Zone
+REL_ROAD,accident,8,Gore
+REL_ROAD,accident,10,Separator
+REL_ROAD,accident,11,Continuous Left - Turn Lane
+REL_ROAD,accident,12,Pedestrian Refuge Island or Traffic Island
+REL_ROAD,accident,98,Not Reported
+REL_ROAD,accident,99,Reported as Unknown
+WRK_ZONE,accident,1,Construction
+WRK_ZONE,accident,2,Maintenance
+WRK_ZONE,accident,3,Utility
+WRK_ZONE,accident,4,"Work Zone, Type Unknown"
+LGT_COND,accident,1,Daylight
+LGT_COND,accident,2,Dark - Not Lighted
+LGT_COND,accident,3,Dark - Lighted
+LGT_COND,accident,4,Dawn
+LGT_COND,accident,5,Dusk
+LGT_COND,accident,6,Dark - Unknown Lighting
+LGT_COND,accident,7,Other
+LGT_COND,accident,8,Not Reported
+LGT_COND,accident,9,Reported as Unknown
+WEATHER,accident,1,Clear
+WEATHER,accident,2,Rain
+WEATHER,accident,3,Sleet or Hail
+WEATHER,accident,4,Snow
+WEATHER,accident,5,"Fog, Smog, Smoke"
+WEATHER,accident,6,Severe Crosswinds
+WEATHER,accident,7,"Blowing Sand, Soil, Dirt"
+WEATHER,accident,8,Other
+WEATHER,accident,10,Cloudy
+WEATHER,accident,11,Blowing Snow
+WEATHER,accident,12,Freezing Rain or Drizzle
+WEATHER,accident,98,Not Reported
+WEATHER,accident,99,Reported as Unknown
+SCH_BUS,accident,0,No
+SCH_BUS,accident,1,Yes
+INT_HWY,accident,0,No
+INT_HWY,accident,1,Yes
+INT_HWY,accident,9,Unknown
+ALCOHOL,accident,1,Alcohol Involved
+ALCOHOL,accident,2,No Alcohol Involved
+ALCOHOL,accident,8,No applicable person
+ALCOHOL,accident,9,Reported as Unknown
+NUMOCCS,vehicle,1,01
+NUMOCCS,vehicle,2,02
+NUMOCCS,vehicle,3,03
+NUMOCCS,vehicle,4,04
+NUMOCCS,vehicle,5,05
+NUMOCCS,vehicle,6,06
+NUMOCCS,vehicle,7,07
+NUMOCCS,vehicle,8,08
+NUMOCCS,vehicle,9,09
+NUMOCCS,vehicle,10,10
+NUMOCCS,vehicle,11,11
+NUMOCCS,vehicle,12,12
+NUMOCCS,vehicle,13,13
+NUMOCCS,vehicle,14,14
+NUMOCCS,vehicle,15,15
+NUMOCCS,vehicle,16,16
+NUMOCCS,vehicle,17,17
+NUMOCCS,vehicle,18,18
+NUMOCCS,vehicle,19,19
+NUMOCCS,vehicle,20,20
+NUMOCCS,vehicle,23,23
+NUMOCCS,vehicle,24,24
+NUMOCCS,vehicle,25,25
+NUMOCCS,vehicle,27,27
+NUMOCCS,vehicle,29,29
+NUMOCCS,vehicle,30,30
+NUMOCCS,vehicle,32,32
+NUMOCCS,vehicle,33,33
+NUMOCCS,vehicle,34,34
+NUMOCCS,vehicle,35,35
+NUMOCCS,vehicle,36,36
+NUMOCCS,vehicle,38,38
+NUMOCCS,vehicle,39,39
+NUMOCCS,vehicle,42,42
+NUMOCCS,vehicle,44,44
+NUMOCCS,vehicle,51,51
+NUMOCCS,vehicle,57,57
+NUMOCCS,vehicle,99,Unknown
+UNITTYPE,vehicle,1,Motor Vehicle In-Transport (Inside or Outside the Trafficway)
+HIT_RUN,vehicle,0,No
+HIT_RUN,vehicle,1,Yes
+MOD_YEAR,vehicle,1932,1932
+MOD_YEAR,vehicle,1939,1939
+MOD_YEAR,vehicle,1940,1940
+MOD_YEAR,vehicle,1941,1941
+MOD_YEAR,vehicle,1948,1948
+MOD_YEAR,vehicle,1949,1949
+MOD_YEAR,vehicle,1951,1951
+MOD_YEAR,vehicle,1953,1953
+MOD_YEAR,vehicle,1956,1956
+MOD_YEAR,vehicle,1957,1957
+MOD_YEAR,vehicle,1958,1958
+MOD_YEAR,vehicle,1964,1964
+MOD_YEAR,vehicle,1965,1965
+MOD_YEAR,vehicle,1966,1966
+MOD_YEAR,vehicle,1967,1967
+MOD_YEAR,vehicle,1968,1968
+MOD_YEAR,vehicle,1969,1969
+MOD_YEAR,vehicle,1970,1970
+MOD_YEAR,vehicle,1971,1971
+MOD_YEAR,vehicle,1972,1972
+MOD_YEAR,vehicle,1973,1973
+MOD_YEAR,vehicle,1974,1974
+MOD_YEAR,vehicle,1975,1975
+MOD_YEAR,vehicle,1976,1976
+MOD_YEAR,vehicle,1977,1977
+MOD_YEAR,vehicle,1978,1978
+MOD_YEAR,vehicle,1979,1979
+MOD_YEAR,vehicle,1980,1980
+MOD_YEAR,vehicle,1981,1981
+MOD_YEAR,vehicle,1982,1982
+MOD_YEAR,vehicle,1983,1983
+MOD_YEAR,vehicle,1984,1984
+MOD_YEAR,vehicle,1985,1985
+MOD_YEAR,vehicle,1986,1986
+MOD_YEAR,vehicle,1987,1987
+MOD_YEAR,vehicle,1988,1988
+MOD_YEAR,vehicle,1989,1989
+MOD_YEAR,vehicle,1990,1990
+MOD_YEAR,vehicle,1991,1991
+MOD_YEAR,vehicle,1992,1992
+MOD_YEAR,vehicle,1993,1993
+MOD_YEAR,vehicle,1994,1994
+MOD_YEAR,vehicle,1995,1995
+MOD_YEAR,vehicle,1996,1996
+MOD_YEAR,vehicle,1997,1997
+MOD_YEAR,vehicle,1998,1998
+MOD_YEAR,vehicle,1999,1999
+MOD_YEAR,vehicle,2000,2000
+MOD_YEAR,vehicle,2001,2001
+MOD_YEAR,vehicle,2002,2002
+MOD_YEAR,vehicle,2003,2003
+MOD_YEAR,vehicle,2004,2004
+MOD_YEAR,vehicle,2005,2005
+MOD_YEAR,vehicle,2006,2006
+MOD_YEAR,vehicle,2007,2007
+MOD_YEAR,vehicle,2008,2008
+MOD_YEAR,vehicle,2009,2009
+MOD_YEAR,vehicle,2010,2010
+MOD_YEAR,vehicle,2011,2011
+MOD_YEAR,vehicle,2012,2012
+MOD_YEAR,vehicle,2013,2013
+MOD_YEAR,vehicle,2014,2014
+MOD_YEAR,vehicle,2015,2015
+MOD_YEAR,vehicle,2016,2016
+MOD_YEAR,vehicle,2017,2017
+MOD_YEAR,vehicle,2018,2018
+MOD_YEAR,vehicle,2019,2019
+MOD_YEAR,vehicle,2020,2020
+MOD_YEAR,vehicle,2021,2021
+MOD_YEAR,vehicle,2022,2022
+MOD_YEAR,vehicle,2023,2023
+MOD_YEAR,vehicle,2024,2024
+MOD_YEAR,vehicle,2025,2025
+MOD_YEAR,vehicle,9998,Not Reported
+MOD_YEAR,vehicle,9999,Unknown
+VPICBODYCLASS,vehicle,1,Convertible/Cabriolet
+VPICBODYCLASS,vehicle,2,Minivan
+VPICBODYCLASS,vehicle,3,Coupe
+VPICBODYCLASS,vehicle,4,Low Speed Vehicle (LSV) / Neighborhood Electric Vehicle (NEV)
+VPICBODYCLASS,vehicle,5,Hatchback/Liftback/Notchback
+VPICBODYCLASS,vehicle,6,Motorcycle - Standard
+VPICBODYCLASS,vehicle,7,Sport Utility Vehicle (SUV)/Multi-Purpose Vehicle (MPV)
+VPICBODYCLASS,vehicle,8,Crossover Utility Vehicle (CUV)
+VPICBODYCLASS,vehicle,9,Van
+VPICBODYCLASS,vehicle,10,Roadster
+VPICBODYCLASS,vehicle,11,Truck
+VPICBODYCLASS,vehicle,12,Motorcycle - Scooter
+VPICBODYCLASS,vehicle,13,Sedan/Saloon
+VPICBODYCLASS,vehicle,15,Wagon
+VPICBODYCLASS,vehicle,16,Bus
+VPICBODYCLASS,vehicle,60,Pickup
+VPICBODYCLASS,vehicle,62,Incomplete - Cutaway
+VPICBODYCLASS,vehicle,63,Incomplete - Chassis Cab (Single Cab)
+VPICBODYCLASS,vehicle,64,Incomplete - Glider
+VPICBODYCLASS,vehicle,65,Incomplete
+VPICBODYCLASS,vehicle,66,Truck-Tractor
+VPICBODYCLASS,vehicle,67,Incomplete - Stripped Chassis
+VPICBODYCLASS,vehicle,69,Off-road Vehicle - All Terrain Vehicle (ATV) (Motorcycle-style)
+VPICBODYCLASS,vehicle,70,Incomplete - Chassis Cab (Double Cab)
+VPICBODYCLASS,vehicle,71,Incomplete - School Bus Chassis
+VPICBODYCLASS,vehicle,72,Incomplete - Commercial Bus Chassis
+VPICBODYCLASS,vehicle,73,Bus - School Bus
+VPICBODYCLASS,vehicle,74,Incomplete - Chassis Cab (Number of Cab Unknown)
+VPICBODYCLASS,vehicle,75,Incomplete - Transit Bus Chassis
+VPICBODYCLASS,vehicle,77,Incomplete - Shuttle Bus Chassis
+VPICBODYCLASS,vehicle,78,Incomplete - Motor Home Chassis
+VPICBODYCLASS,vehicle,80,Motorcycle - Sport
+VPICBODYCLASS,vehicle,81,Motorcycle - Touring / Sport Touring
+VPICBODYCLASS,vehicle,82,Motorcycle - Cruiser
+VPICBODYCLASS,vehicle,83,Motorcycle - Three-Wheeled Motorcycle [2 Rear Wheels]
+VPICBODYCLASS,vehicle,84,Off-road Vehicle - Dirt Bike / Off-Road
+VPICBODYCLASS,vehicle,85,Motorcycle - Dual Sport / Adventure / Supermoto / On/Off-road
+VPICBODYCLASS,vehicle,86,Off-road Vehicle - Enduro (Off-road long distance racing)
+VPICBODYCLASS,vehicle,87,Motorcycle - Small / Minibike
+VPICBODYCLASS,vehicle,94,Motorcycle - Custom
+VPICBODYCLASS,vehicle,95,Cargo Van
+VPICBODYCLASS,vehicle,98,Motorcycle - Street
+VPICBODYCLASS,vehicle,103,Motorcycle - Unenclosed Three Wheeled or Open Autocycle [1 Rear Wheel]
+VPICBODYCLASS,vehicle,104,Motorcycle - Moped
+VPICBODYCLASS,vehicle,105,Off-road Vehicle - Multipurpose Off-Highway Utility Vehicle [MOHUV] or Recreational Off-Highway Vehicle [ROV]
+VPICBODYCLASS,vehicle,107,Incomplete - Bus Chassis
+VPICBODYCLASS,vehicle,108,Motorhome
+VPICBODYCLASS,vehicle,111,Step Van / Walk-in Van
+VPICBODYCLASS,vehicle,112,Incomplete - Commercial Chassis
+VPICBODYCLASS,vehicle,113,"Off-road Vehicle - Motocross (Off-road short distance, closed track racing)"
+VPICBODYCLASS,vehicle,117,Limousine
+VPICBODYCLASS,vehicle,119,Sport Utility Truck (SUT)
+VPICBODYCLASS,vehicle,124,Off-road Vehicle - Golf Cart
+VPICBODYCLASS,vehicle,125,Motorcycle - Unknown Body Class
+VPICBODYCLASS,vehicle,126,Off-road Vehicle - Farm Equipment
+VPICBODYCLASS,vehicle,127,Off-road Vehicle - Construction Equipment
+VPICBODYCLASS,vehicle,128,Ambulance
+VPICBODYCLASS,vehicle,129,Street Sweeper
+VPICBODYCLASS,vehicle,130,Fire Apparatus
+VPICBODYCLASS,vehicle,131,"Motorcycle - Three Wheeled, Unknown Enclosure or Autocycle, Unknown Enclosure"
+VPICBODYCLASS,vehicle,997,Other
+VPICBODYCLASS,vehicle,998,Not Reported
+VPICBODYCLASS,vehicle,999,Unknown
+MAKE,vehicle,2,Jeep / Kaiser-Jeep / Willys- Jeep
+MAKE,vehicle,3,AM General
+MAKE,vehicle,6,Chrysler
+MAKE,vehicle,7,Dodge
+MAKE,vehicle,9,Plymouth
+MAKE,vehicle,12,Ford
+MAKE,vehicle,13,Lincoln
+MAKE,vehicle,14,Mercury
+MAKE,vehicle,18,Buick / Opel
+MAKE,vehicle,19,Cadillac
+MAKE,vehicle,20,Chevrolet
+MAKE,vehicle,21,Oldsmobile
+MAKE,vehicle,22,Pontiac
+MAKE,vehicle,23,GMC
+MAKE,vehicle,24,Saturn
+MAKE,vehicle,25,Grumman
+MAKE,vehicle,29,Other Domestic Manufacturers
+MAKE,vehicle,30,Volkswagen
+MAKE,vehicle,31,Alfa Romeo
+MAKE,vehicle,32,Audi
+MAKE,vehicle,34,BMW
+MAKE,vehicle,35,Nissan/Datsun
+MAKE,vehicle,36,Fiat
+MAKE,vehicle,37,Honda
+MAKE,vehicle,38,Isuzu
+MAKE,vehicle,39,Jaguar
+MAKE,vehicle,41,Mazda
+MAKE,vehicle,42,Mercedes-Benz
+MAKE,vehicle,45,Porsche
+MAKE,vehicle,47,Saab
+MAKE,vehicle,48,Subaru
+MAKE,vehicle,49,Toyota
+MAKE,vehicle,50,Triumph
+MAKE,vehicle,51,Volvo
+MAKE,vehicle,52,Mitsubishi
+MAKE,vehicle,53,Suzuki
+MAKE,vehicle,54,Acura
+MAKE,vehicle,55,Hyundai
+MAKE,vehicle,58,Infiniti
+MAKE,vehicle,59,Lexus
+MAKE,vehicle,62,Land Rover
+MAKE,vehicle,63,KIA
+MAKE,vehicle,65,Smart
+MAKE,vehicle,67,Scion
+MAKE,vehicle,69,Other Import
+MAKE,vehicle,71,Ducati
+MAKE,vehicle,72,Harley-Davidson
+MAKE,vehicle,73,Kawasaki
+MAKE,vehicle,74,Moto-Guzzi
+MAKE,vehicle,75,Norton
+MAKE,vehicle,76,Yamaha
+MAKE,vehicle,77,Victory
+MAKE,vehicle,82,Freightliner
+MAKE,vehicle,84,International Harvester/Navistar
+MAKE,vehicle,85,Kenworth
+MAKE,vehicle,86,Mack
+MAKE,vehicle,87,Peterbilt
+MAKE,vehicle,89,White/Autocar White/GMC
+MAKE,vehicle,90,Bluebird
+MAKE,vehicle,92,Gillig
+MAKE,vehicle,93,MCI
+MAKE,vehicle,94,Thomas Built
+MAKE,vehicle,97,Not Reported
+MAKE,vehicle,98,Other Make
+MAKE,vehicle,99,Unknown Make
+BODY_TYP,vehicle,1,"Convertible(excludes sun-roof,t-bar)"
+BODY_TYP,vehicle,2,"2-door sedan,hardtop,coupe"
+BODY_TYP,vehicle,3,3-door/2-door hatchback
+BODY_TYP,vehicle,4,"4-door sedan, hardtop"
+BODY_TYP,vehicle,5,5-door/4-door hatchback
+BODY_TYP,vehicle,6,Station Wagon (excluding van and truck based)
+BODY_TYP,vehicle,7,"Hatchback, number of doors unknown"
+BODY_TYP,vehicle,8,"Sedan/Hardtop, number of doors unknown"
+BODY_TYP,vehicle,9,Other or Unknown automobile type
+BODY_TYP,vehicle,10,"Auto-based pickup (includes E1 Camino, Caballero, Ranchero, SSR, G8-ST, Subaru Brat, Rabbit Pickup)"
+BODY_TYP,vehicle,12,Large Limousine-more than four side doors or stretched chassis
+BODY_TYP,vehicle,14,"Compact Utility (Utility Vehicle Categories ""Small"" and ""Midsize"")"
+BODY_TYP,vehicle,15,"Large utility (ANSI D16.1 Utility Vehicle Categories and ""Full Size"" and ""Large"")"
+BODY_TYP,vehicle,16,"Utility station wagon (includes suburban limousines, Suburban, Travellall, Grand Wagoneer)"
+BODY_TYP,vehicle,17,3-door coupe
+BODY_TYP,vehicle,19,"Utility Vehicle, Unknown body type"
+BODY_TYP,vehicle,20,"Minivan (Chrysler Town and Country, Caravan, Grand Caravan, Voyager, Voyager, Honda-Odyssey, ...)"
+BODY_TYP,vehicle,21,"Large Van-Includes van-based buses (B150-B350, Sportsman, Royal Maxiwagon, Ram, Tradesman,...)"
+BODY_TYP,vehicle,22,"Step-van or walk-in van (GVWR less than or equal to 10,000 lbs.)"
+BODY_TYP,vehicle,28,"Other van type (Hi-Cube Van, Kary)"
+BODY_TYP,vehicle,29,Unknown van type
+BODY_TYP,vehicle,34,Light Pickup
+BODY_TYP,vehicle,39,Unknown (pickup style) light conventional truck type
+BODY_TYP,vehicle,40,"Cab Chassis Based (includes Rescue Vehicle, Light Stake, Dump, and Tow Truck)"
+BODY_TYP,vehicle,42,Light Vehicle Based Motor Home (Chassis Mounted)
+BODY_TYP,vehicle,48,Unknown light truck type
+BODY_TYP,vehicle,49,"Unknown light vehicle type (automobile,utility vehicle, van, or light truck)"
+BODY_TYP,vehicle,50,School Bus
+BODY_TYP,vehicle,51,Cross Country/Intercity Bus
+BODY_TYP,vehicle,52,Transit Bus (City Bus)
+BODY_TYP,vehicle,55,"Van-Based Bus GVWR greater than 10,000 lbs."
+BODY_TYP,vehicle,58,Other Bus Type
+BODY_TYP,vehicle,59,Unknown Bus Type
+BODY_TYP,vehicle,60,"Step van (GVWR greater than 10,000 lbs.)"
+BODY_TYP,vehicle,61,"Single-unit straight truck or Cab-Chassis (GVWR range 10,001 to 19,500 lbs.)"
+BODY_TYP,vehicle,62,"Single-unit straight truck or Cab-Chassis (GVWR range 19,501 to 26,000 lbs.)"
+BODY_TYP,vehicle,63,"Single-unit straight truck or Cab-Chassis (GVWR greater than 26,000 lbs.)"
+BODY_TYP,vehicle,64,Single-unit straight truck or Cab-Chassis (GVWR unknown)
+BODY_TYP,vehicle,65,Medium/heavy Vehicle based Motor Home
+BODY_TYP,vehicle,66,"Truck-tractor (Cab only, or with any number of trailing unit; any weight)"
+BODY_TYP,vehicle,67,"Medium/heavy Pickup (GVWR greater than 10,000 lbs.)"
+BODY_TYP,vehicle,73,"Camper or Motor Home, unknown GVWR"
+BODY_TYP,vehicle,78,Unknown medium/heavy truck type
+BODY_TYP,vehicle,79,Unknown truck type (light/medium/heavy)
+BODY_TYP,vehicle,80,Two Wheel Motorcycle (excluding motor scooters)
+BODY_TYP,vehicle,81,Moped
+BODY_TYP,vehicle,82,Three-wheel Motorcycle (2 Rear Wheels)
+BODY_TYP,vehicle,83,Off-road Motorcycle
+BODY_TYP,vehicle,84,Motor Scooter
+BODY_TYP,vehicle,85,Unenclosed Three Wheel Motorcycle / Unenclosed Autocycle (1 Rear Wheel)
+BODY_TYP,vehicle,87,Unknown Three Wheel Motorcycle Type
+BODY_TYP,vehicle,88,"Other motored cycle type (mini-bikes, pocket motorcycles ""pocket bikes"")"
+BODY_TYP,vehicle,89,Unknown motored cycle type
+BODY_TYP,vehicle,90,ATV/ATC [All-Terrain Cycle]
+BODY_TYP,vehicle,92,Farm equipment other than trucks
+BODY_TYP,vehicle,93,Construction equipment other than trucks (includes graders)
+BODY_TYP,vehicle,94,Low Speed Vehicle (LSV) / Neighborhood Electric Vehicle (NEV)
+BODY_TYP,vehicle,95,Golf Cart
+BODY_TYP,vehicle,96,Multipurpose Off-Highway Utility Vehicles [MOHUV] or Recreational Off-Highway Vehicle [ROV]
+BODY_TYP,vehicle,97,"Other vehicle type (includes go-cart, fork-lift, city street sweeper dunes/swamp buggy)"
+BODY_TYP,vehicle,98,Not Reported
+BODY_TYP,vehicle,99,Unknown body type
+GVWR_FROM,vehicle,11,"Class 1: 6,000 lbs. or less (2,722 kg or less)"
+GVWR_FROM,vehicle,12,"Class 2: 6,001 - 10,000 lbs. (2,722 - 4,536 kg)"
+GVWR_FROM,vehicle,13,"Class 3: 10,001 - 14,000 lbs. (4,536 - 6,350 kg)"
+GVWR_FROM,vehicle,14,"Class 4: 14,001 - 16,000 lbs. (6,350 - 7,258 kg)"
+GVWR_FROM,vehicle,15,"Class 5: 16,001 - 19,500 lbs. (7,258 - 8,845 kg)"
+GVWR_FROM,vehicle,16,"Class 6: 19,501 - 26,000 lbs. (8,845 - 11,794 kg)"
+GVWR_FROM,vehicle,17,"Class 7: 26,001 - 33,000 lbs. (11,794 - 14,969 kg)"
+GVWR_FROM,vehicle,18,"Class 8: 33,001 lbs. and above (14,969 kg and above)"
+GVWR_FROM,vehicle,98,Not Reported
+GVWR_FROM,vehicle,99,Reported as Unknown
+GVWR_TO,vehicle,11,"Class 1: 6,000 lbs. or less (2,722 kg or less)"
+GVWR_TO,vehicle,12,"Class 2: 6,001 - 10,000 lbs. (2,722 - 4,536 kg)"
+GVWR_TO,vehicle,13,"Class 3: 10,001 - 14,000 lbs. (4,536 - 6,350 kg)"
+GVWR_TO,vehicle,14,"Class 4: 14,001 - 16,000 lbs. (6,350 - 7,258 kg)"
+GVWR_TO,vehicle,15,"Class 5: 16,001 - 19,500 lbs. (7,258 - 8,845 kg)"
+GVWR_TO,vehicle,16,"Class 6: 19,501 - 26,000 lbs. (8,845 - 11,794 kg)"
+GVWR_TO,vehicle,17,"Class 7: 26,001 - 33,000 lbs. (11,794 - 14,969 kg)"
+GVWR_TO,vehicle,18,"Class 8: 33,001 lbs. and above (14,969 kg and above)"
+GVWR_TO,vehicle,98,Not Reported
+GVWR_TO,vehicle,99,Reported as Unknown
+TOW_VEH,vehicle,0,No Trailers
+TOW_VEH,vehicle,1,One Trailer
+TOW_VEH,vehicle,2,Two Trailers
+TOW_VEH,vehicle,3,Three or More Trailers
+TOW_VEH,vehicle,4,"Yes, Number of Trailers Unknown"
+TOW_VEH,vehicle,5,Vehicle Towing Another Motor Vehicle - Fixed Linkage
+TOW_VEH,vehicle,6,Vehicle Towing Another Motor Vehicle - Non-Fixed Linkage
+TOW_VEH,vehicle,7,Trailing Unit Other than a Trailer or Another Motor Vehicle
+TOW_VEH,vehicle,9,Unknown
+TRLR1GVWR,vehicle,0,No Trailer GVWR Required
+TRLR1GVWR,vehicle,11,"Class 1: 6,000 lbs or less (2,722 kg or less)"
+TRLR1GVWR,vehicle,12,"Class 2: 6,001 - 10,000 lbs (2,722 - 4,536 kg)"
+TRLR1GVWR,vehicle,13,"Class 3: 10,001 - 14,000 lbs (4,536 - 6,350 kg)"
+TRLR1GVWR,vehicle,15,"Class 5: 16,001 - 19,500 lbs (7,258 - 8,845 kg)"
+TRLR1GVWR,vehicle,16,"Class 6: 19,501 - 26,000 lbs (8,845 - 11,794 kg)"
+TRLR1GVWR,vehicle,17,"Class 7: 26,001 - 33,000 lbs (11,794 - 14,969 kg)"
+TRLR1GVWR,vehicle,18,"Class 8: 33,001 lbs and above (14,969 kg and above)"
+TRLR1GVWR,vehicle,77,No Trailing Units
+TRLR1GVWR,vehicle,98,Not Reported
+TRLR1GVWR,vehicle,99,Reported as Unknown
+J_KNIFE,vehicle,0,Not an Articulated Vehicle
+J_KNIFE,vehicle,1,No
+J_KNIFE,vehicle,2,Yes - First Event
+J_KNIFE,vehicle,3,Yes - Subsequent Event
+J_KNIFE,vehicle,9,Unknown if Articulated Vehicle
+V_CONFIG,vehicle,0,Not Applicable
+V_CONFIG,vehicle,1,"Single-Unit Truck (2- axle and GVWR more than 10,000 lbs)"
+V_CONFIG,vehicle,2,Single-Unit Truck (3 or more axles)
+V_CONFIG,vehicle,4,Truck Pulling Trailer(s)
+V_CONFIG,vehicle,5,Truck Tractor (Bobtail)
+V_CONFIG,vehicle,6,Truck Tractor/Semi-Trailer
+V_CONFIG,vehicle,7,Truck Tractor/Double
+V_CONFIG,vehicle,8,Truck Tractor/Triple
+V_CONFIG,vehicle,10,"Vehicle 10,000 pounds or less placarded for hazardous materials"
+V_CONFIG,vehicle,19,"Vehicle More Than 10,000 lbs., Other"
+V_CONFIG,vehicle,20,"Bus/Large Van (seats for 9-15 occupants, including driver)"
+V_CONFIG,vehicle,21,"Bus (seats for more than 15 occupants, including driver)"
+V_CONFIG,vehicle,88,"Qualifying Vehicle, Unknown Configuration"
+V_CONFIG,vehicle,99,Unknown
+CARGO_BT,vehicle,0,Not Applicable (N/A)
+CARGO_BT,vehicle,1,Van/Enclosed Box
+CARGO_BT,vehicle,2,Cargo Tank
+CARGO_BT,vehicle,3,Flatbed
+CARGO_BT,vehicle,4,Dump
+CARGO_BT,vehicle,5,Concrete Mixer
+CARGO_BT,vehicle,6,Auto Transporter
+CARGO_BT,vehicle,7,Garbage/Refuse
+CARGO_BT,vehicle,8,Grain/ Chips/ Gravel
+CARGO_BT,vehicle,9,Pole-Trailer
+CARGO_BT,vehicle,10,Log
+CARGO_BT,vehicle,11,Intermodal Container Chassis
+CARGO_BT,vehicle,12,Vehicle Towing Another Motor Vehicle
+CARGO_BT,vehicle,22,Bus
+CARGO_BT,vehicle,96,No Cargo Body Type
+CARGO_BT,vehicle,97,Other
+CARGO_BT,vehicle,98,Unknown Cargo Body Type
+CARGO_BT,vehicle,99,Unknown
+HAZ_INV,vehicle,1,No
+HAZ_INV,vehicle,2,Yes
+HAZ_PLAC,vehicle,0,Not Applicable
+HAZ_PLAC,vehicle,1,No
+HAZ_PLAC,vehicle,2,Yes
+HAZ_PLAC,vehicle,8,Not Reported
+HAZ_REL,vehicle,0,Not Applicable
+HAZ_REL,vehicle,1,No
+HAZ_REL,vehicle,2,Yes
+HAZ_REL,vehicle,8,Not Reported
+BUS_USE,vehicle,0,Not a Bus
+BUS_USE,vehicle,1,School
+BUS_USE,vehicle,4,Intercity
+BUS_USE,vehicle,5,Charter/Tour
+BUS_USE,vehicle,6,Transit/ Commuter
+BUS_USE,vehicle,7,Shuttle
+BUS_USE,vehicle,8,Modified for Personal/Private Use
+BUS_USE,vehicle,97,"Bus, Unknown Use"
+BUS_USE,vehicle,98,Not Reported
+BUS_USE,vehicle,99,Reported as Unknown
+SPEC_USE,vehicle,0,No Special Use Noted
+SPEC_USE,vehicle,1,Taxi
+SPEC_USE,vehicle,2,Vehicle Used for School Transport
+SPEC_USE,vehicle,3,Vehicle Used as Other Bus
+SPEC_USE,vehicle,4,Military
+SPEC_USE,vehicle,5,Police
+SPEC_USE,vehicle,6,Ambulance
+SPEC_USE,vehicle,7,Fire Truck
+SPEC_USE,vehicle,8,Non-Transport Emergency Services Vehicle
+SPEC_USE,vehicle,10,Safety Service Patrols - Incident Response
+SPEC_USE,vehicle,11,Other Incident Response
+SPEC_USE,vehicle,12,Towing - Incident Response
+SPEC_USE,vehicle,19,Motor Vehicle Used for Vehicle Sharing Mobility
+SPEC_USE,vehicle,20,Motor Vehicle Used for Electronic Ride-hailing
+SPEC_USE,vehicle,21,Mail Carrier
+SPEC_USE,vehicle,22,Public Utility
+SPEC_USE,vehicle,23,"Rental Truck over 10,000 lbs."
+SPEC_USE,vehicle,99,Reported as Unknown
+EMER_USE,vehicle,0,Not Applicable
+EMER_USE,vehicle,2,"Non-Emergency, Non-Transport"
+EMER_USE,vehicle,3,Non-Emergency Transport
+EMER_USE,vehicle,4,"Emergency Operation, Emergency Warning Equipment Not in Use"
+EMER_USE,vehicle,5,"Emergency Operation, Emergency Warning Equipment in Use"
+EMER_USE,vehicle,6,"Emergency Operation, Emergency Warning Equipment in Use Unknown"
+EMER_USE,vehicle,8,Not Reported
+EMER_USE,vehicle,9,Reported as Unknown
+TRAV_SP,vehicle,0,Stopped Motor Vehicle In- Transport
+TRAV_SP,vehicle,1,001 MPH
+TRAV_SP,vehicle,2,002 MPH
+TRAV_SP,vehicle,3,003 MPH
+TRAV_SP,vehicle,4,004 MPH
+TRAV_SP,vehicle,5,005 MPH
+TRAV_SP,vehicle,6,006 MPH
+TRAV_SP,vehicle,7,007 MPH
+TRAV_SP,vehicle,8,008 MPH
+TRAV_SP,vehicle,9,009 MPH
+TRAV_SP,vehicle,10,010 MPH
+TRAV_SP,vehicle,11,011 MPH
+TRAV_SP,vehicle,12,012 MPH
+TRAV_SP,vehicle,13,013 MPH
+TRAV_SP,vehicle,14,014 MPH
+TRAV_SP,vehicle,15,015 MPH
+TRAV_SP,vehicle,16,016 MPH
+TRAV_SP,vehicle,17,017 MPH
+TRAV_SP,vehicle,18,018 MPH
+TRAV_SP,vehicle,20,020 MPH
+TRAV_SP,vehicle,21,021 MPH
+TRAV_SP,vehicle,22,022 MPH
+TRAV_SP,vehicle,23,023 MPH
+TRAV_SP,vehicle,24,024 MPH
+TRAV_SP,vehicle,25,025 MPH
+TRAV_SP,vehicle,26,026 MPH
+TRAV_SP,vehicle,27,027 MPH
+TRAV_SP,vehicle,28,028 MPH
+TRAV_SP,vehicle,29,029 MPH
+TRAV_SP,vehicle,30,030 MPH
+TRAV_SP,vehicle,31,031 MPH
+TRAV_SP,vehicle,32,032 MPH
+TRAV_SP,vehicle,33,033 MPH
+TRAV_SP,vehicle,34,034 MPH
+TRAV_SP,vehicle,35,035 MPH
+TRAV_SP,vehicle,36,036 MPH
+TRAV_SP,vehicle,37,037 MPH
+TRAV_SP,vehicle,38,038 MPH
+TRAV_SP,vehicle,39,039 MPH
+TRAV_SP,vehicle,40,040 MPH
+TRAV_SP,vehicle,41,041 MPH
+TRAV_SP,vehicle,42,042 MPH
+TRAV_SP,vehicle,43,043 MPH
+TRAV_SP,vehicle,44,044 MPH
+TRAV_SP,vehicle,45,045 MPH
+TRAV_SP,vehicle,46,046 MPH
+TRAV_SP,vehicle,47,047 MPH
+TRAV_SP,vehicle,48,048 MPH
+TRAV_SP,vehicle,49,049 MPH
+TRAV_SP,vehicle,50,050 MPH
+TRAV_SP,vehicle,51,051 MPH
+TRAV_SP,vehicle,52,052 MPH
+TRAV_SP,vehicle,53,053 MPH
+TRAV_SP,vehicle,54,054 MPH
+TRAV_SP,vehicle,55,055 MPH
+TRAV_SP,vehicle,56,056 MPH
+TRAV_SP,vehicle,57,057 MPH
+TRAV_SP,vehicle,58,058 MPH
+TRAV_SP,vehicle,59,059 MPH
+TRAV_SP,vehicle,60,060 MPH
+TRAV_SP,vehicle,61,061 MPH
+TRAV_SP,vehicle,62,062 MPH
+TRAV_SP,vehicle,63,063 MPH
+TRAV_SP,vehicle,64,064 MPH
+TRAV_SP,vehicle,65,065 MPH
+TRAV_SP,vehicle,66,066 MPH
+TRAV_SP,vehicle,67,067 MPH
+TRAV_SP,vehicle,68,068 MPH
+TRAV_SP,vehicle,69,069 MPH
+TRAV_SP,vehicle,70,070 MPH
+TRAV_SP,vehicle,71,071 MPH
+TRAV_SP,vehicle,72,072 MPH
+TRAV_SP,vehicle,73,073 MPH
+TRAV_SP,vehicle,74,074 MPH
+TRAV_SP,vehicle,75,075 MPH
+TRAV_SP,vehicle,76,076 MPH
+TRAV_SP,vehicle,77,077 MPH
+TRAV_SP,vehicle,78,078 MPH
+TRAV_SP,vehicle,79,079 MPH
+TRAV_SP,vehicle,80,080 MPH
+TRAV_SP,vehicle,81,081 MPH
+TRAV_SP,vehicle,82,082 MPH
+TRAV_SP,vehicle,83,083 MPH
+TRAV_SP,vehicle,84,084 MPH
+TRAV_SP,vehicle,85,085 MPH
+TRAV_SP,vehicle,86,086 MPH
+TRAV_SP,vehicle,87,087 MPH
+TRAV_SP,vehicle,88,088 MPH
+TRAV_SP,vehicle,89,089 MPH
+TRAV_SP,vehicle,90,090 MPH
+TRAV_SP,vehicle,91,091 MPH
+TRAV_SP,vehicle,95,095 MPH
+TRAV_SP,vehicle,96,096 MPH
+TRAV_SP,vehicle,97,097 MPH
+TRAV_SP,vehicle,98,098 MPH
+TRAV_SP,vehicle,99,099 MPH
+TRAV_SP,vehicle,100,100 MPH
+TRAV_SP,vehicle,102,102 MPH
+TRAV_SP,vehicle,104,104 MPH
+TRAV_SP,vehicle,105,105 MPH
+TRAV_SP,vehicle,106,106 MPH
+TRAV_SP,vehicle,110,110 MPH
+TRAV_SP,vehicle,111,111 MPH
+TRAV_SP,vehicle,115,115 MPH
+TRAV_SP,vehicle,118,118 MPH
+TRAV_SP,vehicle,120,120 MPH
+TRAV_SP,vehicle,124,124 MPH
+TRAV_SP,vehicle,129,129 MPH
+TRAV_SP,vehicle,130,130 MPH
+TRAV_SP,vehicle,135,135 MPH
+TRAV_SP,vehicle,140,140 MPH
+TRAV_SP,vehicle,150,150 MPH
+TRAV_SP,vehicle,151,151 MPH
+TRAV_SP,vehicle,997,Greater than 151 MPH
+TRAV_SP,vehicle,998,Not Reported
+TRAV_SP,vehicle,999,Reported as Unknown
+UNDEROVERRIDE,vehicle,0,No Underride or Override
+UNDEROVERRIDE,vehicle,1,Underride
+UNDEROVERRIDE,vehicle,2,Override
+UNDEROVERRIDE,vehicle,7,Not Applicable
+UNDEROVERRIDE,vehicle,8,Not Reported
+UNDEROVERRIDE,vehicle,9,Reported as Unknown
+ROLLOVER,vehicle,0,No Rollover
+ROLLOVER,vehicle,3,Rollover
+ROLLOVER,vehicle,8,Not Applicable
+ROLINLOC,vehicle,0,No Rollover
+ROLINLOC,vehicle,1,On Roadway
+ROLINLOC,vehicle,2,On Shoulder
+ROLINLOC,vehicle,3,On Median/Separator
+ROLINLOC,vehicle,4,In Gore
+ROLINLOC,vehicle,5,On Roadside
+ROLINLOC,vehicle,6,Outside of Trafficway
+ROLINLOC,vehicle,7,In Parking Lane/Zone
+ROLINLOC,vehicle,8,Not Applicable
+ROLINLOC,vehicle,9,Unknown
+IMPACT1,vehicle,0,Non-Collision
+IMPACT1,vehicle,1,1 Clock Point
+IMPACT1,vehicle,2,2 Clock Point
+IMPACT1,vehicle,3,3 Clock Point
+IMPACT1,vehicle,4,4 Clock Point
+IMPACT1,vehicle,5,5 Clock Point
+IMPACT1,vehicle,6,6 Clock Point
+IMPACT1,vehicle,7,7 Clock Point
+IMPACT1,vehicle,8,8 Clock Point
+IMPACT1,vehicle,9,9 Clock Point
+IMPACT1,vehicle,10,10 Clock Point
+IMPACT1,vehicle,11,11 Clock Point
+IMPACT1,vehicle,12,12 Clock Point
+IMPACT1,vehicle,13,Top
+IMPACT1,vehicle,14,Undercarriage
+IMPACT1,vehicle,18,Cargo/Vehicle Parts Set-In-Motion
+IMPACT1,vehicle,19,Other Objects or Person Set-In-Motion
+IMPACT1,vehicle,20,"Object Set in Motion, Unknown if Cargo/Vehicle Parts or Other"
+IMPACT1,vehicle,61,Left
+IMPACT1,vehicle,62,Left-Front Side
+IMPACT1,vehicle,63,Left-Back Side
+IMPACT1,vehicle,81,Right
+IMPACT1,vehicle,82,Right-Front Side
+IMPACT1,vehicle,83,Right-Back Side
+IMPACT1,vehicle,98,Not Reported
+IMPACT1,vehicle,99,Reported as Unknown
+DEFORMED,vehicle,0,No Damage
+DEFORMED,vehicle,2,Minor Damage
+DEFORMED,vehicle,4,Functional Damage
+DEFORMED,vehicle,6,Disabling Damage
+DEFORMED,vehicle,7,"Damage Reported, Extent Unknown"
+DEFORMED,vehicle,8,Not Reported
+DEFORMED,vehicle,9,Reported as Unknown
+M_HARM,vehicle,1,Rollover/Overturn
+M_HARM,vehicle,2,Fire/Explosion
+M_HARM,vehicle,3,Immersion or Partial Immersion
+M_HARM,vehicle,5,Fell/Jumped from Vehicle
+M_HARM,vehicle,6,Injured In Vehicle (Non-Collision)
+M_HARM,vehicle,7,Other Non-Collision
+M_HARM,vehicle,8,Pedestrian
+M_HARM,vehicle,9,Pedalcyclist
+M_HARM,vehicle,10,Railway Vehicle
+M_HARM,vehicle,11,Live Animal
+M_HARM,vehicle,12,Motor Vehicle In-Transport
+M_HARM,vehicle,14,Parked Motor Vehicle
+M_HARM,vehicle,15,Non-Motorist on Personal Conveyance
+M_HARM,vehicle,16,Thrown or Falling Object
+M_HARM,vehicle,17,Boulder
+M_HARM,vehicle,18,Other Object (not fixed)
+M_HARM,vehicle,19,Building
+M_HARM,vehicle,20,Impact Attenuator/Crash Cushion
+M_HARM,vehicle,21,Bridge Pier or Support
+M_HARM,vehicle,23,Bridge Rail (Includes parapet)
+M_HARM,vehicle,24,Guardrail Face
+M_HARM,vehicle,25,Concrete Traffic Barrier
+M_HARM,vehicle,26,Other Traffic Barrier
+M_HARM,vehicle,30,Utility Pole/Light Support
+M_HARM,vehicle,31,"Post, Pole or Other Supports"
+M_HARM,vehicle,32,Culvert
+M_HARM,vehicle,33,Curb
+M_HARM,vehicle,34,Ditch
+M_HARM,vehicle,35,Embankment
+M_HARM,vehicle,38,Fence
+M_HARM,vehicle,39,Wall
+M_HARM,vehicle,40,Fire Hydrant
+M_HARM,vehicle,41,Shrubbery
+M_HARM,vehicle,42,Tree (Standing Only)
+M_HARM,vehicle,43,Other Fixed Object
+M_HARM,vehicle,44,"Pavement Surface Irregularity [ruts, potholes,grates, etc.]"
+M_HARM,vehicle,45,Working Motor Vehicle
+M_HARM,vehicle,46,Traffic Signal Support
+M_HARM,vehicle,48,Snow Bank
+M_HARM,vehicle,49,Ridden Animal or Animal Drawn Conveyance
+M_HARM,vehicle,50,Bridge Overhead Structure
+M_HARM,vehicle,51,Jackknife (harmful to this vehicle)
+M_HARM,vehicle,52,Guardrail End
+M_HARM,vehicle,53,Mail Box
+M_HARM,vehicle,54,"Motor Vehicle In-Transport Strikes or is Struck by Cargo, Persons or Objects Set-in-Motion from/by Another Motor Vehicle In Transport"
+M_HARM,vehicle,57,Cable Barrier
+M_HARM,vehicle,58,Ground
+M_HARM,vehicle,59,Traffic Sign Support
+M_HARM,vehicle,72,"Cargo/Equipment Loss, Shift, or Damage [harmful]"
+M_HARM,vehicle,73,Object That Had Fallen From Motor Vehicle In-Transport
+M_HARM,vehicle,74,Road Vehicle on Rails
+M_HARM,vehicle,91,Unknown Object Not Fixed
+M_HARM,vehicle,93,Unknown Fixed Object
+M_HARM,vehicle,98,"Harmful Event, Details Not Reported"
+M_HARM,vehicle,99,Reported as Unknown
+FIRE_EXP,vehicle,0,No or Not Reported
+FIRE_EXP,vehicle,1,Yes
+DR_PRES,vehicle,0,No Driver Present/Not Applicable
+DR_PRES,vehicle,1,Yes
+DR_PRES,vehicle,9,Unknown
+VEH_ALCH,vehicle,1,Alcohol Involved
+VEH_ALCH,vehicle,2,No Alcohol Involved
+VEH_ALCH,vehicle,8,No Driver Present
+VEH_ALCH,vehicle,9,Reported as Unknown
+SPEEDREL,vehicle,0,No
+SPEEDREL,vehicle,2,"Yes, Racing"
+SPEEDREL,vehicle,3,"Yes, Exceeded Speed Limit"
+SPEEDREL,vehicle,4,"Yes, Too Fast for Conditions"
+SPEEDREL,vehicle,5,"Yes, Specifics Unknown"
+SPEEDREL,vehicle,8,No Driver Present/Unknown if Driver Present
+SPEEDREL,vehicle,9,Reported as Unknown
+VTRAFWAY,vehicle,0,Non-Trafficway or Driveway Access
+VTRAFWAY,vehicle,1,"Two-Way, Not Divided"
+VTRAFWAY,vehicle,2,"Two-Way, Divided, Unprotected Median"
+VTRAFWAY,vehicle,3,"Two-Way,  Divided, Positive  Median Barrier"
+VTRAFWAY,vehicle,4,One-Way Trafficway
+VTRAFWAY,vehicle,5,"Two-Way, Not Divided With a Continuous Left-Turn Lane"
+VTRAFWAY,vehicle,6,Entrance/Exit Ramp
+VTRAFWAY,vehicle,7,"Two-Way Divided, Unknown if Unprotected Median or Positive Median Barrier"
+VTRAFWAY,vehicle,8,Not Reported
+VTRAFWAY,vehicle,9,Reported as Unknown
+VNUM_LAN,vehicle,0,Non-Trafficway or Driveway Access
+VNUM_LAN,vehicle,1,One lane
+VNUM_LAN,vehicle,2,Two lanes
+VNUM_LAN,vehicle,3,Three lanes
+VNUM_LAN,vehicle,4,Four lanes
+VNUM_LAN,vehicle,5,Five lanes
+VNUM_LAN,vehicle,6,Six lanes
+VNUM_LAN,vehicle,7,Seven or more lanes
+VNUM_LAN,vehicle,8,Not Reported
+VNUM_LAN,vehicle,9,Reported as Unknown
+VSPD_LIM,vehicle,0,No Statutory Limit/Non-Trafficway or Driveway Access
+VSPD_LIM,vehicle,5,5 MPH
+VSPD_LIM,vehicle,10,10 MPH
+VSPD_LIM,vehicle,15,15 MPH
+VSPD_LIM,vehicle,20,20 MPH
+VSPD_LIM,vehicle,25,25 MPH
+VSPD_LIM,vehicle,30,30 MPH
+VSPD_LIM,vehicle,35,35 MPH
+VSPD_LIM,vehicle,40,40 MPH
+VSPD_LIM,vehicle,45,45 MPH
+VSPD_LIM,vehicle,50,50 MPH
+VSPD_LIM,vehicle,55,55 MPH
+VSPD_LIM,vehicle,60,60 MPH
+VSPD_LIM,vehicle,65,65 MPH
+VSPD_LIM,vehicle,70,70 MPH
+VSPD_LIM,vehicle,75,75 MPH
+VSPD_LIM,vehicle,80,80 MPH
+VSPD_LIM,vehicle,98,Not Reported
+VSPD_LIM,vehicle,99,Reported as Unknown
+VALIGN,vehicle,0,Non-Trafficway or Driveway Access
+VALIGN,vehicle,1,Straight
+VALIGN,vehicle,2,Curve - Right
+VALIGN,vehicle,3,Curve - Left
+VALIGN,vehicle,4,Curve - Unknown Direction
+VALIGN,vehicle,8,Not Reported
+VALIGN,vehicle,9,Reported as Unknown
+VPROFILE,vehicle,0,Non-Trafficway or Driveway Access
+VPROFILE,vehicle,1,Level
+VPROFILE,vehicle,2,"Grade, Unknown Slope"
+VPROFILE,vehicle,3,Hillcrest
+VPROFILE,vehicle,4,Sag (Bottom)
+VPROFILE,vehicle,5,Uphill
+VPROFILE,vehicle,6,Downhill
+VPROFILE,vehicle,8,Not Reported
+VPROFILE,vehicle,9,Reported as Unknown
+VSURCOND,vehicle,0,Non-Trafficway or Driveway Access
+VSURCOND,vehicle,1,Dry
+VSURCOND,vehicle,2,Wet
+VSURCOND,vehicle,3,Snow
+VSURCOND,vehicle,4,Ice/Frost
+VSURCOND,vehicle,5,Sand
+VSURCOND,vehicle,6,Water (Standing or Moving)
+VSURCOND,vehicle,7,Oil
+VSURCOND,vehicle,8,Other
+VSURCOND,vehicle,10,Slush
+VSURCOND,vehicle,11,"Mud, Dirt or Gravel"
+VSURCOND,vehicle,98,Not Reported
+VSURCOND,vehicle,99,Reported as Unknown
+VTRAFCON,vehicle,0,No Controls
+VTRAFCON,vehicle,1,Traffic control signal (on colors) without Pedestrian Signal
+VTRAFCON,vehicle,2,Traffic control signal (on colors) with Pedestrian Signal
+VTRAFCON,vehicle,3,Traffic control signal(on colors) not known whether or not Pedestrian Signal
+VTRAFCON,vehicle,4,Flashing Traffic Control Signal
+VTRAFCON,vehicle,7,Lane Use Control Signal
+VTRAFCON,vehicle,8,Other Highway Traffic Signal
+VTRAFCON,vehicle,9,Unknown Highway Traffic Signal
+VTRAFCON,vehicle,20,Stop Sign
+VTRAFCON,vehicle,21,Yield Sign
+VTRAFCON,vehicle,23,School Zone Sign/Device
+VTRAFCON,vehicle,28,Other Regulatory Sign
+VTRAFCON,vehicle,29,Unknown Regulatory Sign
+VTRAFCON,vehicle,40,Warning Sign
+VTRAFCON,vehicle,50,Person
+VTRAFCON,vehicle,65,Railway Crossing Device
+VTRAFCON,vehicle,97,Not Reported
+VTRAFCON,vehicle,98,Other
+VTRAFCON,vehicle,99,Reported as Unknown
+VTCONT_F,vehicle,0,No Controls
+VTCONT_F,vehicle,1,Device Not Functioning
+VTCONT_F,vehicle,2,Device Functioning-Functioning Improperly
+VTCONT_F,vehicle,3,Device Functioning Properly
+VTCONT_F,vehicle,4,"Device Not Functioning or Device Functioning Improperly, Specifics Unknown"
+VTCONT_F,vehicle,8,Not Reported
+VTCONT_F,vehicle,9,Reported as Unknown
+P_CRASH1,vehicle,0,No Driver Present / Unknown if Driver Present
+P_CRASH1,vehicle,1,Going Straight
+P_CRASH1,vehicle,2,Decelerating in Road
+P_CRASH1,vehicle,3,Accelerating in Road
+P_CRASH1,vehicle,4,Starting in Road
+P_CRASH1,vehicle,5,Stopped in Roadway
+P_CRASH1,vehicle,6,Passing or Overtaking Another Vehicle
+P_CRASH1,vehicle,7,"Disabled or ""Parked"" in Travel lane"
+P_CRASH1,vehicle,8,Leaving a Parking Position
+P_CRASH1,vehicle,9,Entering a Parking Position
+P_CRASH1,vehicle,10,Turning Right
+P_CRASH1,vehicle,11,Turning Left
+P_CRASH1,vehicle,12,Making a U-turn
+P_CRASH1,vehicle,13,Backing Up (other than for Parking Position)
+P_CRASH1,vehicle,14,Negotiating a Curve
+P_CRASH1,vehicle,15,Changing Lanes
+P_CRASH1,vehicle,16,Merging
+P_CRASH1,vehicle,17,Successful Avoidance Maneuver to a Previous Critical Event
+P_CRASH1,vehicle,98,Other(specify:)
+P_CRASH1,vehicle,99,Unknown
+P_CRASH2,vehicle,1,Blow out/flat tire
+P_CRASH2,vehicle,2,Stalled engine
+P_CRASH2,vehicle,3,"Disabling vehicle failure (e.g., wheel fell off) (specify:)"
+P_CRASH2,vehicle,4,"Non-disabling vehicle problem (e.g., hood flew up)(specify:)"
+P_CRASH2,vehicle,5,"Suddenly Encountered Poor Road conditions (Puddle, Pot Hole, Ice, Etc.) (Specify:)"
+P_CRASH2,vehicle,6,Traveling Too Fast for Conditions or Road Configuration
+P_CRASH2,vehicle,8,Other cause of control loss (specify:)
+P_CRASH2,vehicle,9,Unknown cause of control loss
+P_CRASH2,vehicle,10,Over the lane line on left side of travel lane
+P_CRASH2,vehicle,11,Over the lane line on right side of travel lane
+P_CRASH2,vehicle,12,Off the edge of the road on the left side
+P_CRASH2,vehicle,13,Off the edge of the road on the right side
+P_CRASH2,vehicle,14,End departure
+P_CRASH2,vehicle,15,Turning Left
+P_CRASH2,vehicle,16,Turning Right
+P_CRASH2,vehicle,17,Crossing Over (Passing Through) Junction
+P_CRASH2,vehicle,18,This vehicle decelerating
+P_CRASH2,vehicle,19,Unknown travel direction
+P_CRASH2,vehicle,20,Backing
+P_CRASH2,vehicle,21,Making a U-Turn
+P_CRASH2,vehicle,50,Other vehicle stopped
+P_CRASH2,vehicle,51,Traveling in same direction with lower steady speed
+P_CRASH2,vehicle,52,Traveling in same direction while decelerating
+P_CRASH2,vehicle,53,Traveling in same direction with higher speed
+P_CRASH2,vehicle,54,Traveling in opposite direction
+P_CRASH2,vehicle,56,Backing
+P_CRASH2,vehicle,59,Unknown Travel Direction/Speed of Other Motor Vehicle in Lane
+P_CRASH2,vehicle,60,From adjacent lane (same direction) over left lane line
+P_CRASH2,vehicle,61,From adjacent lane (same direction) over right lane line
+P_CRASH2,vehicle,62,From opposite direction  over left lane line
+P_CRASH2,vehicle,63,From opposite direction  over right lane line
+P_CRASH2,vehicle,64,"From Parking Lane/Shoulder, Median/Crossover, Roadside"
+P_CRASH2,vehicle,65,"From crossing street, turning into same direction"
+P_CRASH2,vehicle,66,"From crossing street, across path"
+P_CRASH2,vehicle,67,"From crossing street, turning into opposite direction"
+P_CRASH2,vehicle,68,"From crossing street, intended path not known"
+P_CRASH2,vehicle,70,"From driveway, turning into same direction"
+P_CRASH2,vehicle,71,"From driveway, across path"
+P_CRASH2,vehicle,72,"From driveway, turning into opposite direction"
+P_CRASH2,vehicle,73,"From driveway, intended path not known"
+P_CRASH2,vehicle,74,From entrance to limited access highway
+P_CRASH2,vehicle,78,Encroachment by other vehicle - details unknown
+P_CRASH2,vehicle,80,Pedestrian in road
+P_CRASH2,vehicle,81,Pedestrian approaching road
+P_CRASH2,vehicle,82,Pedestrian unknown location
+P_CRASH2,vehicle,83,Pedalcyclist or other non-motorist in road
+P_CRASH2,vehicle,84,Pedalcyclist or other non-motorist approaching road
+P_CRASH2,vehicle,85,Pedalcyclist or other non-motorist unknown location
+P_CRASH2,vehicle,87,Animal in road
+P_CRASH2,vehicle,88,Animal approaching road
+P_CRASH2,vehicle,89,Animal -unknown location
+P_CRASH2,vehicle,90,Object in road
+P_CRASH2,vehicle,91,Object approaching road
+P_CRASH2,vehicle,92,Object unknown location
+P_CRASH2,vehicle,98,Other critical precrash event (specify:)
+P_CRASH2,vehicle,99,Unknown
+P_CRASH3,vehicle,0,No Driver Present / Unknown if Driver Present
+P_CRASH3,vehicle,1,No Avoidance Maneuver
+P_CRASH3,vehicle,5,Releasing brakes
+P_CRASH3,vehicle,6,Steering left
+P_CRASH3,vehicle,7,Steering right
+P_CRASH3,vehicle,8,Braking and steering left
+P_CRASH3,vehicle,9,Braking and steering right
+P_CRASH3,vehicle,10,Accelerating
+P_CRASH3,vehicle,11,Accelerating and steering left
+P_CRASH3,vehicle,12,Accelerating and steering right
+P_CRASH3,vehicle,15,Braking and Unknown Steering Direction
+P_CRASH3,vehicle,16,Braking
+P_CRASH3,vehicle,98,Other actions (specify:)
+P_CRASH3,vehicle,99,Unknown/Not Reported
+PCRASH4,vehicle,0,No Driver Present / Unknown if Driver Present
+PCRASH4,vehicle,1,Tracking
+PCRASH4,vehicle,2,Skidding longitudinally  rotation less than 30 degrees
+PCRASH4,vehicle,3,Skidding laterally clockwise rotation
+PCRASH4,vehicle,4,Skidding laterally counterclockwise rotation
+PCRASH4,vehicle,5,"Skidding Laterally, Rotation Direction Unknown"
+PCRASH4,vehicle,9,Precrash stability unknown
+PCRASH5,vehicle,0,No Driver Present / Unknown if Driver Present
+PCRASH5,vehicle,1,Stayed in original travel lane
+PCRASH5,vehicle,2,"Stayed on roadway, but left original travel lane"
+PCRASH5,vehicle,3,"Stayed on roadway, not known if left original travel lane"
+PCRASH5,vehicle,4,Departed roadway
+PCRASH5,vehicle,5,Remained off roadway
+PCRASH5,vehicle,6,Returned to roadway
+PCRASH5,vehicle,7,Entered roadway
+PCRASH5,vehicle,9,Unknown
+ACC_TYPE,vehicle,0,M0-No Impact
+ACC_TYPE,vehicle,1,A1-Single Driver-Right Roadside Departure-Drive Off Road
+ACC_TYPE,vehicle,2,A2-Single Driver-Right Roadside Departure-Control/Traction Loss
+ACC_TYPE,vehicle,3,"A3-Single Driver-Right Roadside Departure-Avoid Collision With Veh., Ped., Anim."
+ACC_TYPE,vehicle,4,A4-Single Driver-Right Roadside Departure-Specifics Other
+ACC_TYPE,vehicle,5,A5-Single Driver-Right Roadside Departure-Specifics Unknown
+ACC_TYPE,vehicle,6,B6-Single Driver-Left Roadside Departure-Drive Off Road
+ACC_TYPE,vehicle,7,B7-Single Driver-Left Roadside Departure-Control/Traction Loss
+ACC_TYPE,vehicle,8,"B8-Single Driver-Left Roadside Departure-Avoid Collision With Veh., Ped., Anim."
+ACC_TYPE,vehicle,9,B9-Single Driver-Left Roadside Departure-Specifics Other
+ACC_TYPE,vehicle,10,B10-Single Driver-Left Roadside Departure-Specifics Unknown
+ACC_TYPE,vehicle,11,C11-Single Driver-Forward Impact-Parked Veh.
+ACC_TYPE,vehicle,12,C12-Single Driver-Forward Impact-Sta. Object
+ACC_TYPE,vehicle,13,C13-Single Driver-Forward Impact-Pedestrian/ Animal
+ACC_TYPE,vehicle,14,C14-Single Driver-Forward Impact-End Departure
+ACC_TYPE,vehicle,15,C15-Single Driver-Forward Impact-Specifics Other
+ACC_TYPE,vehicle,16,C16-Single Driver-Forward Impact-Specifics Unknown
+ACC_TYPE,vehicle,20,"D20-Same Trafficway, Same Direction-Rear End-Stopped"
+ACC_TYPE,vehicle,21,"D21-Same Trafficway, Same Direction-Rear End-Stopped, Straight"
+ACC_TYPE,vehicle,22,"D22-Same Trafficway, Same Direction-Rear End-Stopped, Left"
+ACC_TYPE,vehicle,23,"D23-Same Trafficway, Same Direction-Rear End-Stopped, Right"
+ACC_TYPE,vehicle,24,"D24-Same Trafficway, Same Direction-Rear End-Slower"
+ACC_TYPE,vehicle,25,"D25-Same Trafficway, Same Direction-Rear End-Slower, Going Straight"
+ACC_TYPE,vehicle,26,"D26-Same Trafficway, Same Direction-Rear End-Slower, Going Left"
+ACC_TYPE,vehicle,27,"D27-Same Trafficway, Same Direction-Rear End-Slower, Going Right"
+ACC_TYPE,vehicle,28,"D28-Same Trafficway, Same Direction-Rear End-Decelerating (Slowing)"
+ACC_TYPE,vehicle,29,"D29-Same Trafficway, Same Direction-Rear End-Decelerating (Slowing), Going Straight"
+ACC_TYPE,vehicle,30,"D30-Same Trafficway, Same Direction-Rear End-Decelerating (Slowing), Going Left"
+ACC_TYPE,vehicle,31,"D31-Same Trafficway, Same Direction-Rear End-Decelerating (Slowing), Going Right"
+ACC_TYPE,vehicle,32,"D32-Same Trafficway, Same Direction-Rear End-Specifics Other"
+ACC_TYPE,vehicle,33,"D33-Same Trafficway, Same Direction-Rear End-Specifics Unknown"
+ACC_TYPE,vehicle,38,"E38-Same Trafficway, Same Direction-Forward Impact-Avoid Collision with Vehicle"
+ACC_TYPE,vehicle,39,"E39-Same Trafficway, Same Direction-Forward Impact-Avoid Collision with Vehicle"
+ACC_TYPE,vehicle,40,"E40-Same Trafficway, Same Direction-Forward Impact-Avoid Collision With Object"
+ACC_TYPE,vehicle,41,"E41-Same Trafficway, Same Direction-Forward Impact-Avoid Collision With Object"
+ACC_TYPE,vehicle,42,"E42-Same Trafficway, Same Direction-Forward Impact-Specifics Other"
+ACC_TYPE,vehicle,44,"F44-Same Trafficway, Same Direction-Angle, Sideswipe-Straight Ahead on Left"
+ACC_TYPE,vehicle,45,"F45-Same Trafficway, Same Direction-Angle, Sideswipe-Straight Ahead on Left/Right"
+ACC_TYPE,vehicle,46,"F46-Same Trafficway, Same Direction-Angle, Sideswipe-Changing Lanes to the Right"
+ACC_TYPE,vehicle,47,"F47-Same Trafficway, Same Direction-Angle, Sideswipe-Changing Lanes to the Left"
+ACC_TYPE,vehicle,48,"F48-Same Trafficway, Same Direction-Angle, Sideswipe-Specifics Other"
+ACC_TYPE,vehicle,49,"F49-Same Trafficway, Same Direction-Angle, Sideswipe-Specifics Unknown"
+ACC_TYPE,vehicle,50,"G50-Same Trafficway, Opposite Direction-Head-On-Lateral Move (Left/Right)"
+ACC_TYPE,vehicle,51,"G51-Same Trafficway, Opposite Direction-Head-On-Lateral Move (Going Straight)"
+ACC_TYPE,vehicle,52,"G52-Same Trafficway, Opposite Direction-Head-On-Specifics Other"
+ACC_TYPE,vehicle,53,"G53-Same Trafficway, Opposite Direction-Head-On-Specifics Unknown"
+ACC_TYPE,vehicle,54,"H54-Same Trafficway, Opposite Direction-Forward Impact-Control/Traction Loss"
+ACC_TYPE,vehicle,55,"H55-Same Trafficway, Opposite Direction-Forward Impact-Control/Traction Loss"
+ACC_TYPE,vehicle,56,"H56-Same Trafficway, Opposite Direction-Forward Impact-Control/Traction Loss"
+ACC_TYPE,vehicle,57,"H57-Same Trafficway, Opposite Direction-Forward Impact-Control/Traction Loss"
+ACC_TYPE,vehicle,58,"H58-Same Trafficway, Opposite Direction-Forward Impact-Avoid Collision With Vehicle"
+ACC_TYPE,vehicle,59,"H59-Same Trafficway, Opposite Direction-Forward Impact-Avoid Collision With Vehicle"
+ACC_TYPE,vehicle,60,"H60-Same Trafficway, Opposite Direction-Forward Impact-Avoid Collision With Object"
+ACC_TYPE,vehicle,61,"H61-Same Trafficway, Opposite Direction-Forward Impact-Avoid Collision With Object"
+ACC_TYPE,vehicle,62,"H62-Same Trafficway, Opposite Direction-Forward Impact-Specifics Other"
+ACC_TYPE,vehicle,64,"I64-Same Trafficway, Opposite Direction-Angle, Sideswipe-Lateral Move (Left/Right)"
+ACC_TYPE,vehicle,65,"I65-Same Trafficway, Opposite Direction-Angle, Sideswipe-Lateral Move (Going Straight)"
+ACC_TYPE,vehicle,66,"I66-Same Trafficway, Opposite Direction-Angle, Sideswipe-Specifics Other"
+ACC_TYPE,vehicle,67,"I67-Same Trafficway, Opposite Direction-Angle, Sideswipe-Specifics Unknown"
+ACC_TYPE,vehicle,68,J68-Trafficway Vehicle Turning-Turn Across Path-Initial Opposite Directions (Left/Right)
+ACC_TYPE,vehicle,69,J69-Trafficway Vehicle Turning-Turn Across Path-Initial Opposite Directions (Going Straight)
+ACC_TYPE,vehicle,70,J70-Trafficway Vehicle Turning-Turn Across Path-Initial Same Directions (Turning Right)
+ACC_TYPE,vehicle,71,J71-Trafficway Vehicle Turning-Turn Across Path-Initial Same Directions (Going Straight)
+ACC_TYPE,vehicle,72,J72-Trafficway Vehicle Turning-Turn Across Path-Initial Same Directions (Turning Left)
+ACC_TYPE,vehicle,73,J73-Trafficway Vehicle Turning-Turn Across Path-Initial Same Directions (Going Straight)
+ACC_TYPE,vehicle,74,J74-Trafficway Vehicle Turning-Turn Across Path-Specifics Other
+ACC_TYPE,vehicle,75,J75-Trafficway Vehicle Turning-Turn Across Path-Specifics Unknown
+ACC_TYPE,vehicle,76,K76-Trafficway Vehicle Turning-Turn Into Path-Turn Into Same Direction (Turning Left)
+ACC_TYPE,vehicle,77,K77-Trafficway Vehicle Turning-Turn Into Path-Turn Into Same Direction (Going Straight)
+ACC_TYPE,vehicle,78,K78-Trafficway Vehicle Turning-Turn Into Path-Turn Into Same Direction (Turning Right)
+ACC_TYPE,vehicle,79,K79-Trafficway Vehicle Turning-Turn Into Path-Turn Into Same Direction (Going Straight)
+ACC_TYPE,vehicle,80,K80-Trafficway Vehicle Turning-Turn Into Path-Turn Into Opposite Directions (Turning Right)
+ACC_TYPE,vehicle,81,K81-Trafficway Vehicle Turning-Turn Into Path-Turn Into Opposite Directions (Going Straight)
+ACC_TYPE,vehicle,82,K82-Trafficway Vehicle Turning-Turn Into Path-Turn Into Opposite Directions (Turning Left)
+ACC_TYPE,vehicle,83,K83-Trafficway Vehicle Turning-Turn Into Path-Turn Into Opposite Directions (Going Straight)
+ACC_TYPE,vehicle,84,K84-Trafficway Vehicle Turning-Turn Into Path-Specifics Other
+ACC_TYPE,vehicle,85,K85-Trafficway Vehicle Turning-Turn Into Path-Specifics Unknown
+ACC_TYPE,vehicle,86,L86-Intersecting Paths-Straight Paths-Striking from the Right
+ACC_TYPE,vehicle,87,L87-Intersecting Paths-Straight Paths-Struck on the Right
+ACC_TYPE,vehicle,88,L88-Intersecting Paths-Straight Paths-Striking from the Left
+ACC_TYPE,vehicle,89,L89-Intersecting Paths-Straight Paths-Struck on the left
+ACC_TYPE,vehicle,90,L90-Intersecting Paths-Straight Paths-Specifics Other
+ACC_TYPE,vehicle,91,L91-Intersecting Paths-Straight Paths-Specifics Unknown
+ACC_TYPE,vehicle,92,M92-Backing-Backing Veh.
+ACC_TYPE,vehicle,93,M93-Backing-Other Vehicle
+ACC_TYPE,vehicle,98,M98-Other Crash Type
+ACC_TYPE,vehicle,99,M99-Unknown
+AGE,person,0,Less than One Year
+AGE,person,1,1 Year
+AGE,person,2,2 Years
+AGE,person,3,3 Years
+AGE,person,4,4 Years
+AGE,person,5,5 Years
+AGE,person,6,6 Years
+AGE,person,7,7 Years
+AGE,person,8,8 Years
+AGE,person,9,9 Years
+AGE,person,10,10 Years
+AGE,person,11,11 Years
+AGE,person,12,12 Years
+AGE,person,13,13 Years
+AGE,person,14,14 Years
+AGE,person,15,15 Years
+AGE,person,16,16 Years
+AGE,person,17,17 Years
+AGE,person,18,18 Years
+AGE,person,19,19 Years
+AGE,person,20,20 Years
+AGE,person,21,21 Years
+AGE,person,22,22 Years
+AGE,person,23,23 Years
+AGE,person,24,24 Years
+AGE,person,25,25 Years
+AGE,person,26,26 Years
+AGE,person,27,27 Years
+AGE,person,28,28 Years
+AGE,person,29,29 Years
+AGE,person,30,30 Years
+AGE,person,31,31 Years
+AGE,person,32,32 Years
+AGE,person,33,33 Years
+AGE,person,34,34 Years
+AGE,person,35,35 Years
+AGE,person,36,36 Years
+AGE,person,37,37 Years
+AGE,person,38,38 Years
+AGE,person,39,39 Years
+AGE,person,40,40 Years
+AGE,person,41,41 Years
+AGE,person,42,42 Years
+AGE,person,43,43 Years
+AGE,person,44,44 Years
+AGE,person,45,45 Years
+AGE,person,46,46 Years
+AGE,person,47,47 Years
+AGE,person,48,48 Years
+AGE,person,49,49 Years
+AGE,person,50,50 Years
+AGE,person,51,51 Years
+AGE,person,52,52 Years
+AGE,person,53,53 Years
+AGE,person,54,54 Years
+AGE,person,55,55 Years
+AGE,person,56,56 Years
+AGE,person,57,57 Years
+AGE,person,58,58 Years
+AGE,person,59,59 Years
+AGE,person,60,60 Years
+AGE,person,61,61 Years
+AGE,person,62,62 Years
+AGE,person,63,63 Years
+AGE,person,64,64 Years
+AGE,person,65,65 Years
+AGE,person,66,66 Years
+AGE,person,67,67 Years
+AGE,person,68,68 Years
+AGE,person,69,69 Years
+AGE,person,70,70 Years
+AGE,person,71,71 Years
+AGE,person,72,72 Years
+AGE,person,73,73 Years
+AGE,person,74,74 Years
+AGE,person,75,75 Years
+AGE,person,76,76 Years
+AGE,person,77,77 Years
+AGE,person,78,78 Years
+AGE,person,79,79 Years
+AGE,person,80,80 Years
+AGE,person,81,81 Years
+AGE,person,82,82 Years
+AGE,person,83,83 Years
+AGE,person,84,84 Years
+AGE,person,85,85 Years
+AGE,person,86,86 Years
+AGE,person,87,87 Years
+AGE,person,88,88 Years
+AGE,person,89,89 Years
+AGE,person,90,90 Years
+AGE,person,91,91 Years
+AGE,person,92,92 Years
+AGE,person,93,93 Years
+AGE,person,94,94 Years
+AGE,person,95,95 Years
+AGE,person,96,96 Years
+AGE,person,97,97 Years
+AGE,person,98,98 Years
+AGE,person,99,99 Years
+AGE,person,101,101 Years
+AGE,person,102,102 Years
+AGE,person,106,106 Years
+AGE,person,998,Not Reported
+AGE,person,999,Reported as Unknown
+SEX,person,1,Male
+SEX,person,2,Female
+SEX,person,8,Not Reported
+SEX,person,9,Reported as Unknown
+PER_TYP,person,1,Driver of a Motor Vehicle In-Transport
+PER_TYP,person,2,Passenger of a Motor Vehicle In-Transport
+PER_TYP,person,3,Occupant of a Motor Vehicle Not In- Transport
+PER_TYP,person,4,Occupant of a Non-Motor Vehicle Transport Device
+PER_TYP,person,5,Pedestrian
+PER_TYP,person,6,Bicyclist
+PER_TYP,person,7,Other Pedalcyclist
+PER_TYP,person,8,Person on a Personal Conveyance
+PER_TYP,person,9,Unknown Occupant Type in a Motor Vehicle In- Transport
+PER_TYP,person,10,Person In/On a Building
+PER_TYP,person,19,Unknown Type of Non-Motorist
+INJ_SEV,person,0,No Apparent Injury (O)
+INJ_SEV,person,1,Possible Injury (C)
+INJ_SEV,person,2,Suspected Minor Injury (B)
+INJ_SEV,person,3,Suspected Serious Injury (A)
+INJ_SEV,person,4,Fatal Injury (K)
+INJ_SEV,person,5,"Injured, Severity Unknown"
+INJ_SEV,person,6,Died Prior to Crash*
+INJ_SEV,person,9,Unknown/Not Reported
+SEAT_POS,person,0,Not a Motor Vehicle Occupant
+SEAT_POS,person,11,"Front Seat, Left Side"
+SEAT_POS,person,12,"Front Seat, Middle"
+SEAT_POS,person,13,"Front Seat, Right Side"
+SEAT_POS,person,18,"Front Seat, Other"
+SEAT_POS,person,19,"Front Seat, Unknown"
+SEAT_POS,person,21,"Second Seat, Left Side"
+SEAT_POS,person,22,"Second Seat, Middle"
+SEAT_POS,person,23,"Second Seat, Right Side"
+SEAT_POS,person,28,"Second Seat, Other"
+SEAT_POS,person,29,"Second Seat, Unknown"
+SEAT_POS,person,31,"Third Seat, Left Side"
+SEAT_POS,person,32,"Third Seat, Middle"
+SEAT_POS,person,33,"Third Seat, Right Side"
+SEAT_POS,person,38,"Third Seat, Other"
+SEAT_POS,person,39,"Third Seat, Unknown"
+SEAT_POS,person,41,"Fourth Seat, Left Side"
+SEAT_POS,person,42,"Fourth Seat, Middle"
+SEAT_POS,person,43,"Fourth Seat, Right Side"
+SEAT_POS,person,49,"Fourth Seat, Unknown"
+SEAT_POS,person,50,Sleeper Section of Cab (Truck)
+SEAT_POS,person,51,Other Passenger in enclosed passenger or cargo area
+SEAT_POS,person,52,Other Passenger in unenclosed passenger or cargo area
+SEAT_POS,person,54,Trailing Unit
+SEAT_POS,person,55,Riding on Exterior of Vehicle
+SEAT_POS,person,56,Appended to a Motor Vehicle for Motion
+SEAT_POS,person,98,Not Reported
+SEAT_POS,person,99,Reported as Unknown
+REST_USE,person,1,Shoulder Belt Only Used
+REST_USE,person,2,Lap Belt Only Used
+REST_USE,person,3,Shoulder and Lap Belt Used
+REST_USE,person,4,Child Restraint Type Unknown
+REST_USE,person,6,Racing-Style Harness Used
+REST_USE,person,8,Restraint Used - Type Unknown
+REST_USE,person,10,Child Restraint System - Forward Facing
+REST_USE,person,11,Child Restraint System - Rear Facing
+REST_USE,person,12,Booster Seat
+REST_USE,person,20,None Used/Not Applicable
+REST_USE,person,96,Not a Motor Vehicle Occupant
+REST_USE,person,97,Other
+REST_USE,person,98,Not Reported
+REST_USE,person,99,Reported as Unknown
+REST_MIS,person,0,No Indication of Misuse
+REST_MIS,person,1,"Yes, Indication of Misuse"
+REST_MIS,person,7,None Used/Not Applicable
+REST_MIS,person,8,Not a Motor Vehicle Occupant
+HELM_USE,person,5,DOT-Compliant Motorcycle Helmet
+HELM_USE,person,16,"Helmet, Other than DOT-Compliant Motorcycle Helmet"
+HELM_USE,person,17,No Helmet
+HELM_USE,person,19,"Helmet, Unknown if DOT-Compliant"
+HELM_USE,person,20,Not Applicable
+HELM_USE,person,96,Not a Motor Vehicle Occupant
+HELM_USE,person,98,Not Reported
+HELM_USE,person,99,Reported as Unknown if Helmet Worn
+HELM_MIS,person,0,No Indication of Misuse
+HELM_MIS,person,1,"Yes, Indication of Misuse"
+HELM_MIS,person,7,None Used/Not Applicable
+HELM_MIS,person,8,Not a Motor Vehicle Occupant
+AIR_BAG,person,1,Deployed- Front
+AIR_BAG,person,2,"Deployed- Side (door, seatback)"
+AIR_BAG,person,3,Deployed- Curtain (roof)
+AIR_BAG,person,7,"Deployed- Other (Knee, air belt, etc.)"
+AIR_BAG,person,8,Deployed- Combination
+AIR_BAG,person,9,Deployment- Unknown Location
+AIR_BAG,person,20,Not Deployed
+AIR_BAG,person,97,Not a Motor Vehicle Occupant
+AIR_BAG,person,98,Not Reported
+AIR_BAG,person,99,Reported as Deployment Unknown
+EJECTION,person,0,Not Ejected
+EJECTION,person,1,Totally Ejected
+EJECTION,person,2,Partially Ejected
+EJECTION,person,3,Ejected - Unknown Degree
+EJECTION,person,7,Not Reported
+EJECTION,person,8,Not Applicable
+EJECTION,person,9,Reported as Unknown if Ejected
+DRINKING,person,0,No (Alcohol Not Involved)
+DRINKING,person,1,Yes (Alcohol Involved)
+DRINKING,person,8,Not Reported
+DRINKING,person,9,Reported as Unknown

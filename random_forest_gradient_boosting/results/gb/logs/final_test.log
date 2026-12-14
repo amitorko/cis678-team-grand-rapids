@@ -1,0 +1,5 @@
+[gb/final_test] train 92,651  features 88 (68 cat, 20 num)  target target_5class
+reused params from results/gb/main: {'clf__min_samples_leaf': 50, 'clf__max_leaf_nodes': 31, 'clf__max_features': 0.3, 'clf__learning_rate': 0.03, 'clf__l2_regularization': 1.0, 'clf__class_weight': 'inv_sqrt'}
+CV macro-F1 0.4174 ± 0.0078  (train 0.6991)  rounds [230, 161, 244, 251, 195]
+test macro-F1 0.4252
+(2.1 min) -> /mnt/projects/dujia_project/MachineLearning_Project/results/gb/final_test

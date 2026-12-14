@@ -1,0 +1,433 @@
+{
+  "kind": "test",
+  "target": "target_5class",
+  "classes": [
+    "No apparent injury (O)",
+    "Possible injury (C)",
+    "Suspected minor injury (B)",
+    "Suspected serious injury (A)",
+    "Fatal (K)"
+  ],
+  "bootstrap": 200,
+  "seed": 678,
+  "reference": "RF",
+  "files": {
+    "Majority": "(built in)",
+    "RF": "results/rf/main/predictions_test.csv",
+    "GB": "results/gb/final_test/predictions_test.csv"
+  },
+  "models": {
+    "Majority": {
+      "model": "Majority",
+      "kind": "test",
+      "target": "target_5class",
+      "n": 23160,
+      "accuracy": 0.720768566493955,
+      "balanced_accuracy": 0.2,
+      "macro_f1": 0.1675457305598073,
+      "macro_roc_auc": 0.5,
+      "macro_pr_auc": 0.2,
+      "weighted_f1": 0.6038084801888737,
+      "mean_abs_class_error": 0.49490500863557857,
+      "quadratic_kappa": 0.0,
+      "share_of_errors_off_by_one": 0.463893613731251,
+      "log_loss": 0.9081691990749979,
+      "confusion_matrix": [
+        [
+          16693,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3000,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2123,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1160,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          184,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "RF": {
+      "model": "RF",
+      "kind": "test",
+      "target": "target_5class",
+      "n": 23160,
+      "accuracy": 0.692832469775475,
+      "balanced_accuracy": 0.45996953253320194,
+      "macro_f1": 0.4441140056749869,
+      "macro_roc_auc": 0.8539956276607598,
+      "macro_pr_auc": 0.4205426333680471,
+      "weighted_f1": 0.7042324880112368,
+      "mean_abs_class_error": 0.433419689119171,
+      "quadratic_kappa": 0.6022067789687116,
+      "share_of_errors_off_by_one": 0.6578577452909755,
+      "log_loss": 0.8054555012735778,
+      "confusion_matrix": [
+        [
+          13785,
+          1528,
+          1048,
+          329,
+          3
+        ],
+        [
+          1223,
+          835,
+          675,
+          260,
+          7
+        ],
+        [
+          481,
+          365,
+          846,
+          407,
+          24
+        ],
+        [
+          134,
+          124,
+          322,
+          515,
+          65
+        ],
+        [
+          4,
+          6,
+          14,
+          95,
+          65
+        ]
+      ]
+    },
+    "GB": {
+      "model": "GB",
+      "kind": "test",
+      "target": "target_5class",
+      "n": 23160,
+      "accuracy": 0.7234455958549223,
+      "balanced_accuracy": 0.41701121408458264,
+      "macro_f1": 0.42517550976411717,
+      "macro_roc_auc": 0.8605579873895917,
+      "macro_pr_auc": 0.4330523609169961,
+      "weighted_f1": 0.7171869228401078,
+      "mean_abs_class_error": 0.3926165803108808,
+      "quadratic_kappa": 0.6019684564569745,
+      "share_of_errors_off_by_one": 0.6588602654176424,
+      "log_loss": 0.7133361023617555,
+      "confusion_matrix": [
+        [
+          14763,
+          1037,
+          633,
+          257,
+          3
+        ],
+        [
+          1502,
+          765,
+          506,
+          221,
+          6
+        ],
+        [
+          668,
+          366,
+          731,
+          347,
+          11
+        ],
+        [
+          211,
+          134,
+          316,
+          458,
+          41
+        ],
+        [
+          7,
+          9,
+          25,
+          105,
+          38
+        ]
+      ]
+    }
+  },
+  "per_class": [
+    {
+      "model": "Majority",
+      "class_id": 0,
+      "class": "No apparent injury (O)",
+      "support": 16693,
+      "prevalence": 0.720768566493955,
+      "precision": 0.720768566493955,
+      "recall": 1.0,
+      "f1": 0.8377286527990364,
+      "roc_auc": 0.5,
+      "pr_auc": 0.720768566493955,
+      "pr_auc_lift": 1.0
+    },
+    {
+      "model": "Majority",
+      "class_id": 1,
+      "class": "Possible injury (C)",
+      "support": 3000,
+      "prevalence": 0.12953367875647667,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.12953367875647667,
+      "pr_auc_lift": 1.0
+    },
+    {
+      "model": "Majority",
+      "class_id": 2,
+      "class": "Suspected minor injury (B)",
+      "support": 2123,
+      "prevalence": 0.09166666666666666,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.09166666666666666,
+      "pr_auc_lift": 1.0
+    },
+    {
+      "model": "Majority",
+      "class_id": 3,
+      "class": "Suspected serious injury (A)",
+      "support": 1160,
+      "prevalence": 0.05008635578583765,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.05008635578583765,
+      "pr_auc_lift": 1.0
+    },
+    {
+      "model": "Majority",
+      "class_id": 4,
+      "class": "Fatal (K)",
+      "support": 184,
+      "prevalence": 0.007944732297063902,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.007944732297063902,
+      "pr_auc_lift": 1.0
+    },
+    {
+      "model": "RF",
+      "class_id": 0,
+      "class": "No apparent injury (O)",
+      "support": 16693,
+      "prevalence": 0.720768566493955,
+      "precision": 0.8821270877327702,
+      "recall": 0.8257952435152459,
+      "f1": 0.8530321782178217,
+      "roc_auc": 0.861604479056383,
+      "pr_auc": 0.9375608850851784,
+      "pr_auc_lift": 1.30077937450265
+    },
+    {
+      "model": "RF",
+      "class_id": 1,
+      "class": "Possible injury (C)",
+      "support": 3000,
+      "prevalence": 0.12953367875647667,
+      "precision": 0.2921623512946116,
+      "recall": 0.2783333333333333,
+      "f1": 0.28508023216114714,
+      "roc_auc": 0.7206187169312169,
+      "pr_auc": 0.25899167736435336,
+      "pr_auc_lift": 1.9994157492528082
+    },
+    {
+      "model": "RF",
+      "class_id": 2,
+      "class": "Suspected minor injury (B)",
+      "support": 2123,
+      "prevalence": 0.09166666666666666,
+      "precision": 0.29122203098106714,
+      "recall": 0.39849269901083373,
+      "f1": 0.33651551312649164,
+      "roc_auc": 0.8230493831259914,
+      "pr_auc": 0.29694385959688124,
+      "pr_auc_lift": 3.239387559238705
+    },
+    {
+      "model": "RF",
+      "class_id": 3,
+      "class": "Suspected serious injury (A)",
+      "support": 1160,
+      "prevalence": 0.05008635578583765,
+      "precision": 0.3206724782067248,
+      "recall": 0.44396551724137934,
+      "f1": 0.37237888647866957,
+      "roc_auc": 0.8961958855799371,
+      "pr_auc": 0.3061969527366712,
+      "pr_auc_lift": 6.113380539121814
+    },
+    {
+      "model": "RF",
+      "class_id": 4,
+      "class": "Fatal (K)",
+      "support": 184,
+      "prevalence": 0.007944732297063902,
+      "precision": 0.39634146341463417,
+      "recall": 0.3532608695652174,
+      "f1": 0.3735632183908046,
+      "roc_auc": 0.9685096736102701,
+      "pr_auc": 0.30301979205715135,
+      "pr_auc_lift": 38.140969478497965
+    },
+    {
+      "model": "GB",
+      "class_id": 0,
+      "class": "No apparent injury (O)",
+      "support": 16693,
+      "prevalence": 0.720768566493955,
+      "precision": 0.8607661360853595,
+      "recall": 0.8843826753729108,
+      "f1": 0.8724146082023402,
+      "roc_auc": 0.8652174422924227,
+      "pr_auc": 0.939176127614838,
+      "pr_auc_lift": 1.3030203747414875
+    },
+    {
+      "model": "GB",
+      "class_id": 1,
+      "class": "Possible injury (C)",
+      "support": 3000,
+      "prevalence": 0.12953367875647667,
+      "precision": 0.3310255300735612,
+      "recall": 0.255,
+      "f1": 0.28808134061382035,
+      "roc_auc": 0.7398445188492062,
+      "pr_auc": 0.2851701197108979,
+      "pr_auc_lift": 2.201513324168132
+    },
+    {
+      "model": "GB",
+      "class_id": 2,
+      "class": "Suspected minor injury (B)",
+      "support": 2123,
+      "prevalence": 0.09166666666666666,
+      "precision": 0.3306196291270918,
+      "recall": 0.34432406971267077,
+      "f1": 0.33733271804337794,
+      "roc_auc": 0.8320118125767734,
+      "pr_auc": 0.31349790556325513,
+      "pr_auc_lift": 3.4199771515991473
+    },
+    {
+      "model": "GB",
+      "class_id": 3,
+      "class": "Suspected serious injury (A)",
+      "support": 1160,
+      "prevalence": 0.05008635578583765,
+      "precision": 0.329971181556196,
+      "recall": 0.39482758620689656,
+      "f1": 0.35949764521193095,
+      "roc_auc": 0.8983028605015674,
+      "pr_auc": 0.31883227624778226,
+      "pr_auc_lift": 6.365651308533308
+    },
+    {
+      "model": "GB",
+      "class_id": 4,
+      "class": "Fatal (K)",
+      "support": 184,
+      "prevalence": 0.007944732297063902,
+      "precision": 0.3838383838383838,
+      "recall": 0.20652173913043478,
+      "f1": 0.26855123674911663,
+      "roc_auc": 0.9674133027279884,
+      "pr_auc": 0.3085853754482072,
+      "pr_auc_lift": 38.8415070401113
+    }
+  ],
+  "paired": [
+    {
+      "model": "Majority",
+      "reference": "RF",
+      "metric": "macro_f1",
+      "difference": -0.27656827511517956,
+      "ci_low": -0.2932642698915219,
+      "ci_high": -0.2620228233806985,
+      "share_of_resamples_better": 0.0
+    },
+    {
+      "model": "Majority",
+      "reference": "RF",
+      "metric": "macro_roc_auc",
+      "difference": -0.35399562766075976,
+      "ci_low": -0.3579373208662233,
+      "ci_high": -0.3495080686744585,
+      "share_of_resamples_better": 0.0
+    },
+    {
+      "model": "Majority",
+      "reference": "RF",
+      "metric": "macro_pr_auc",
+      "difference": -0.22054263336804708,
+      "ci_low": -0.23746193856835598,
+      "ci_high": -0.20765559376460863,
+      "share_of_resamples_better": 0.0
+    },
+    {
+      "model": "GB",
+      "reference": "RF",
+      "metric": "macro_f1",
+      "difference": -0.018938495910869713,
+      "ci_low": -0.0342044774255585,
+      "ci_high": -0.005372076694353054,
+      "share_of_resamples_better": 0.005
+    },
+    {
+      "model": "GB",
+      "reference": "RF",
+      "metric": "macro_roc_auc",
+      "difference": 0.006562359728831901,
+      "ci_low": 0.004354213282070229,
+      "ci_high": 0.008594410392622443,
+      "share_of_resamples_better": 1.0
+    },
+    {
+      "model": "GB",
+      "reference": "RF",
+      "metric": "macro_pr_auc",
+      "difference": 0.012509727548949023,
+      "ci_low": 0.0022355728858414873,
+      "ci_high": 0.02249868854665694,
+      "share_of_resamples_better": 0.99
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[no_borderline] train 92,651  test 23,160  features 86 (66 cat, 20 num/binary)  target target_5class  encoding onehot
+reused params from results/rf/main: {'clf__min_samples_leaf': 5, 'clf__max_features': 0.1, 'clf__max_depth': 30, 'clf__class_weight': 'balanced_subsample'}
+CV macro-F1 0.4201 ± 0.0080   (train 0.8163)
+                              precision    recall  f1-score   support
+
+      No apparent injury (O)      0.871     0.832     0.851     16693
+         Possible injury (C)      0.294     0.262     0.277      3000
+  Suspected minor injury (B)      0.291     0.379     0.329      2123
+Suspected serious injury (A)      0.307     0.428     0.357      1160
+                   Fatal (K)      0.413     0.337     0.371       184
+
+                    accuracy                          0.693     23160
+                   macro avg      0.435     0.448     0.437     23160
+                weighted avg      0.711     0.693     0.700     23160
+
+test macro-F1 0.4372  accuracy 0.6925  OOB macro-F1 0.4607  full-train macro-F1 0.8090  (36.6 min) -> /mnt/projects/dujia_project/MachineLearning_Project/results/rf/no_borderline
+CV macro-F1 0.4201 ± 0.0080 (pooled 0.4204)  accuracy 0.6879  (44.5 min) -> /mnt/projects/dujia_project/MachineLearning_Project/results/rf/no_borderline

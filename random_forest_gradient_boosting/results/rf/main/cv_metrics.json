@@ -1,0 +1,92 @@
+{
+  "run": "main",
+  "n_estimators": 300,
+  "best_params": {
+    "clf__min_samples_leaf": 5,
+    "clf__max_features": 0.1,
+    "clf__max_depth": 30,
+    "clf__class_weight": "balanced_subsample"
+  },
+  "cv_macro_f1_per_fold": [
+    0.4202370829310243,
+    0.4255423045014989,
+    0.4238095728300336,
+    0.4267564052206372,
+    0.4121238882715682
+  ],
+  "cv_macro_f1_mean": 0.4216938507509524,
+  "cv_macro_f1_std": 0.0052654095430940935,
+  "cv_pooled_macro_f1": 0.4217596230632913,
+  "cv_weighted_f1": 0.6992537311498229,
+  "cv_accuracy": 0.6866304734973179,
+  "cv_per_class": {
+    "No apparent injury (O)": {
+      "precision": 0.881532764450169,
+      "recall": 0.819947585174092,
+      "f1-score": 0.8496256352562361,
+      "support": 66775.0
+    },
+    "Possible injury (C)": {
+      "precision": 0.2848605577689243,
+      "recall": 0.2740148296259268,
+      "f1-score": 0.2793324557306043,
+      "support": 12003.0
+    },
+    "Suspected minor injury (B)": {
+      "precision": 0.28572607260726074,
+      "recall": 0.4076035781544256,
+      "f1-score": 0.33595265812960806,
+      "support": 8496.0
+    },
+    "Suspected serious injury (A)": {
+      "precision": 0.3054626532887402,
+      "recall": 0.41336206896551725,
+      "f1-score": 0.3513142229141863,
+      "support": 4640.0
+    },
+    "Fatal (K)": {
+      "precision": 0.3271812080536913,
+      "recall": 0.2645861601085482,
+      "f1-score": 0.29257314328582146,
+      "support": 737.0
+    }
+  },
+  "cv_confusion_matrix": [
+    [
+      54752,
+      6194,
+      4364,
+      1422,
+      43
+    ],
+    [
+      4950,
+      3289,
+      2810,
+      922,
+      32
+    ],
+    [
+      1868,
+      1478,
+      3463,
+      1622,
+      65
+    ],
+    [
+      519,
+      557,
+      1385,
+      1918,
+      261
+    ],
+    [
+      21,
+      28,
+      98,
+      395,
+      195
+    ]
+  ],
+  "runtime_min": 7.3
+}

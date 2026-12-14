@@ -1,0 +1,11 @@
+leaf    1: train F1 0.9967  CV F1 0.3633  gap 0.6334  ROC-AUC 0.8487  PR-AUC 0.4100  (17.5 min)
+leaf    2: train F1 0.9531  CV F1 0.3957  gap 0.5574  ROC-AUC 0.8507  PR-AUC 0.4124  (14.8 min)
+leaf    3: train F1 0.8966  CV F1 0.4110  gap 0.4856  ROC-AUC 0.8507  PR-AUC 0.4102  (13.0 min)
+leaf    5: train F1 0.8147  CV F1 0.4221  gap 0.3925  ROC-AUC 0.8477  PR-AUC 0.4056  (11.0 min)
+leaf    8: train F1 0.7262  CV F1 0.4195  gap 0.3067  ROC-AUC 0.8447  PR-AUC 0.4010  (10.0 min)
+leaf   12: train F1 0.6493  CV F1 0.4108  gap 0.2386  ROC-AUC 0.8408  PR-AUC 0.3946  (8.7 min)
+leaf   20: train F1 0.5595  CV F1 0.3971  gap 0.1624  ROC-AUC 0.8365  PR-AUC 0.3873  (7.4 min)
+leaf   35: train F1 0.4828  CV F1 0.3794  gap 0.1034  ROC-AUC 0.8313  PR-AUC 0.3788  (5.8 min)
+leaf   50: train F1 0.4439  CV F1 0.3704  gap 0.0735  ROC-AUC 0.8278  PR-AUC 0.3748  (5.3 min)
+leaf  100: train F1 0.3895  CV F1 0.3541  gap 0.0354  ROC-AUC 0.8218  PR-AUC 0.3679  (4.0 min)
+-> /mnt/projects/dujia_project/MachineLearning_Project/results/rf/regularization
